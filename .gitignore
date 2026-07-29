@@ -1,0 +1,6 @@
+exports/*
+!exports/.gitkeep
+website/site/
+site/
+*.pyc
+.DS_Store

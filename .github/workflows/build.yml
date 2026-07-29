@@ -1,0 +1,37 @@
+name: build-publicacion
+on:
+  push:
+    branches: [main, next]
+  workflow_dispatch:
+
+jobs:
+  exports:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar pandoc y tectonic
+        run: |
+          sudo apt-get update && sudo apt-get install -y pandoc
+          curl -fsSL https://tectonic.newton.computer/install.sh | sh || true
+      - name: Generar DOCX/EPUB/HTML/PDF
+        run: bash scripts/build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: libro-${{ github.ref_name }}
+          path: exports/
+
+  website:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install mkdocs-material pymdown-extensions
+      - run: mkdocs build
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: website/site}
+      - uses: actions/deploy-pages@v4

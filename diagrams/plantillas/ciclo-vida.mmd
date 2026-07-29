@@ -1,0 +1,7 @@
+%% Tipo: Ciclo de vida — estados
+stateDiagram-v2
+    [*] --> Borrador
+    Borrador --> RevisionTecnica
+    RevisionTecnica --> RevisionEditorial
+    RevisionEditorial --> Publicado
+    Publicado --> [*]

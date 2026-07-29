@@ -1,0 +1,20 @@
+site_name: Dominar la Inteligencia Artificial en 2026
+site_description: De usuario a arquitecto de soluciones basadas en IA
+theme:
+  name: material
+  language: es
+  palette:
+    scheme: slate
+  features: [navigation.sections, navigation.top, search.suggest, content.code.copy]
+docs_dir: manuscript
+site_dir: website/site
+markdown_extensions:
+  - admonition
+  - tables
+  - toc: {permalink: true}
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+plugins: [search]

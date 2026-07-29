@@ -1,0 +1,14 @@
+PENDIENTE DE DECISIÓN DEL AUTOR
+================================
+
+Propuesta de licenciamiento dual (habitual en proyectos libro + código):
+
+1. CONTENIDO EDITORIAL (manuscript/, docs/, prompts/, diagrams/):
+   Creative Commons BY-NC-ND 4.0 — o "Todos los derechos reservados"
+   si el libro se publicará comercialmente con una editorial.
+
+2. CÓDIGO (tools/, scripts/, labs/, plantillas técnicas):
+   Licencia MIT.
+
+Sustituir este fichero por el texto íntegro de la(s) licencia(s) elegida(s)
+antes de hacer público el repositorio. No publicar sin resolver este punto.

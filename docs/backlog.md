@@ -1,5 +1,7 @@
 # Backlog y seguimiento
 
+**Sprint 1:** B001–B003 · **Sprint 2:** B004–B007 · **Sprint 3:** B011–B020 · **Sprint 4:** B021–B023
+
 Estados: `Backlog · Borrador · Revisión técnica · Revisión editorial · Publicado`
 
 | ID | Entregable | Fase | Prioridad | Estado |

@@ -1,36 +1,52 @@
 # Dominar la Inteligencia Artificial en 2026
 ### De usuario a arquitecto de soluciones basadas en IA
 
-Proyecto editorial tratado como producto software. **Estado: arquitectura congelada (v1.0), Fase 2 (Fundamentos) en curso.**
+Plataforma editorial tratada como producto software. **Arquitectura congelada (v1.0) · Repositorio v2.0 · Fase 2 (Fundamentos) en curso.**
 
 ## Documentos normativos
-1. [`PROJECT_CHARTER.md`](PROJECT_CHARTER.md) — visión, fases, backlog, criterios de calidad
-2. [`docs/indice/`](docs/indice/) — Índice v1.0 (congelado): **qué** se escribe
-3. [`docs/style-guide/`](docs/style-guide/) — Guía Editorial v1.0: **cómo** se escribe
+| Documento | Define |
+|---|---|
+| [`docs/indice/`](docs/indice/) — Índice v1.0 (congelado) | **Qué** se escribe |
+| [`docs/style-guide/`](docs/style-guide/) — Guía Editorial v1.0 | **Cómo** se escribe |
+| [`PROJECT_CHARTER.md`](PROJECT_CHARTER.md) | **Cuándo y con qué proceso** |
+
+## Cuatro flujos de trabajo
+1. **Editorial** — capítulos: backlog → investigación → redacción → revisión técnica → revisión editorial → publicado (`docs/backlog.md`)
+2. **Companion** — prompts, diagramas, código, plantillas, laboratorios (`prompts/ diagrams/ labs/ templates/`)
+3. **Web/Publicación** — HTML, PDF, DOCX, EPUB + portal MkDocs (`tools/build_book.py`, workflows)
+4. **Calidad** — validación continua (`tools/validate_book.py`, CI en cada PR)
+
+## Herramientas
+```bash
+python3 tools/create_chapter.py NN parte-XX "Título"   # nuevo capítulo + prompts/cap-NN/
+python3 tools/create_lab.py N "Título"                 # nuevo laboratorio
+python3 tools/create_diagram.py NN YY tipo "slug"      # diagrama desde plantilla normalizada
+python3 tools/validate_book.py [--strict]              # flujo calidad (el que ejecuta la CI)
+python3 tools/build_book.py [all|docx|epub|html|pdf]   # exportaciones Pandoc
+python3 tools/publish.py X.Y                           # valida, construye, anota y etiqueta edición
+```
+
+## Automatización (GitHub Actions)
+- `validate.yml` — en cada PR y push: validación editorial.
+- `build.yml` — en push a `main`/`next`: validación + 4 salidas como artefactos.
+- `publish.yml` — en tag `edicion-X.Y`: validación estricta, GitHub Release con las salidas y despliegue del portal (Pages).
 
 ## Estructura
 ```
-docs/        índice, guía editorial, arquitectura, roadmap, backlog, changelog, convenciones
-manuscript/  prólogo, parte-00…parte-10, apéndices (fuente Markdown del libro)
-prompts/     biblioteca P-XX-NNN por capítulo
-diagrams/    diagramas como código (Mermaid) + 6 plantillas normalizadas
-labs/        recursos de los 7 laboratorios
-templates/   plantillas de capítulo, laboratorio y prompt
-scripts/     build.sh (Pandoc: DOCX/EPUB/HTML/PDF) · new-chapter.sh
-exports/     salidas generadas (no versionadas)
-website/     portal MkDocs Material (generado)
+docs/        índice, guía editorial, arquitectura, backlog, convenciones
+manuscript/  prólogo, parte-00…parte-10, apéndices (fuente única Markdown)
+prompts/     biblioteca P-XX-NNN por capítulo        diagrams/  diagramas como código + 6 plantillas
+labs/        recursos de los 7 laboratorios          templates/ capítulo, laboratorio, prompt
+tools/       herramientas del proyecto (Python)      scripts/   wrappers
+exports/     salidas generadas                       website/   portal MkDocs (generado)
 ```
 
-## Flujo de trabajo
-1. `git checkout -b cap/NN-slug`
-2. `./scripts/new-chapter.sh NN parte-XX "Título"` (o editar el stub existente)
-3. Redactar conforme a la Guía Editorial; recursos en `prompts/`, `diagrams/`, `labs/`
-4. Actualizar estado en `docs/backlog.md`
-5. PR a `next` → revisión técnica y editorial → merge
-6. `main` publica automáticamente (GitHub Actions: exportaciones + portal web)
+## Antes de publicar en GitHub
+1. Resolver `LICENSE` (propuesta dual dentro del fichero).
+2. `git config user.email` con tu correo real.
+3. Activar GitHub Pages con origen "GitHub Actions".
 
-## Build local
-```bash
-bash scripts/build.sh          # DOCX, EPUB, HTML (+PDF si hay LaTeX/tectonic)
-pip install mkdocs-material pymdown-extensions && mkdocs serve   # portal web
-```
+## Sprints (Fase 2)
+- **Sprint 1:** Prólogo · Cap. 0 · Cap. 1
+- **Sprint 2:** Caps. 2–5
+- **Sprint 3:** Parte III completa · **Sprint 4:** Parte IV · …

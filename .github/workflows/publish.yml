@@ -1,0 +1,43 @@
+name: publish
+on:
+  push:
+    tags: ['edicion-*']
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Instalar pandoc y tectonic
+        run: |
+          sudo apt-get update && sudo apt-get install -y pandoc
+          curl -fsSL https://tectonic.newton.computer/install.sh | sh || true
+      - name: Validar (estricto)
+        run: python3 tools/validate_book.py --strict
+      - name: Construir libro
+        run: python3 tools/build_book.py all
+      - name: Crear release con las salidas
+        uses: softprops/action-gh-release@v2
+        with:
+          files: exports/*
+          body_path: RELEASE_NOTES.md
+
+  website:
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install mkdocs-material pymdown-extensions
+      - run: mkdocs build
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: website/site}
+      - uses: actions/deploy-pages@v4

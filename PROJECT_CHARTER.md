@@ -25,7 +25,7 @@ Desarrollar una obra técnica de referencia sobre Inteligencia Artificial aplica
 
 ## 3. Alcance
 
-**Incluye:** manuscrito completo, laboratorios, biblioteca de prompts (500+), plantillas (100+), diagramas fuente, portal web, pipeline de publicación.
+**Incluye como objetivo de la edición 1.0:** manuscrito completo, laboratorios, biblioteca de prompts (500+), plantillas (100+), diagramas fuente, portal web y pipeline de publicación. El estado efectivo de cada entregable se registra en `docs/backlog.md`.
 **Excluye (edición 1.0):** traducciones, versión audiolibro, cursos derivados.
 
 ## 4. Entregables

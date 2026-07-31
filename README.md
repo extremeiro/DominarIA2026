@@ -23,8 +23,12 @@ python3 tools/create_lab.py N "Título"                 # nuevo laboratorio
 python3 tools/create_diagram.py NN YY tipo "slug"      # diagrama desde plantilla normalizada
 python3 tools/validate_book.py [--strict]              # flujo calidad (el que ejecuta la CI)
 python3 tools/build_book.py [all|docx|epub|html|pdf]   # exportaciones Pandoc
-python3 tools/publish.py X.Y                           # valida, construye, anota y etiqueta edición
+python3 tools/publish.py X.Y "Resumen de la edición"  # valida, construye, anota y etiqueta
+python3 -m unittest discover -s tests -v               # pruebas de las herramientas
 ```
+
+La validación normal admite avisos de esqueletos durante la redacción. La
+validación `--strict` convierte esos avisos en error y se utiliza para publicar.
 
 ## Automatización (GitHub Actions)
 - `validate.yml` — en cada PR y push: validación editorial.

@@ -13,7 +13,14 @@ jobs:
       - name: Instalar pandoc y tectonic
         run: |
           sudo apt-get update && sudo apt-get install -y pandoc
-          curl -fsSL https://tectonic.newton.computer/install.sh | sh || true
+          curl --proto '=https' --tlsv1.2 -fsSL https://tectonic.newton.computer/install.sh | sh
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: Verificar herramientas
+        run: |
+          pandoc --version
+          tectonic --version
+      - name: Pruebas de herramientas
+        run: python3 -m unittest discover -s tests -v
       - name: Validar
         run: python3 tools/validate_book.py
       - name: Construir libro

@@ -7,8 +7,8 @@ Estados: `Backlog · Borrador · Revisión técnica · Revisión editorial · Pu
 | ID | Entregable | Fase | Prioridad | Estado |
 |---|---|---|---|---|
 | B001 | Prólogo | 2 | Alta | Borrador |
-| B002 | Capítulo 0 | 2 | Alta | Borrador |
-| B003 | Capítulo 1 | 2 | Alta | Backlog |
+| B002 | Capítulo 0 | 2 | Alta | Revisión técnica |
+| B003 | Capítulo 1 | 2 | Alta | Revisión técnica |
 | B004 | Capítulo 2 | 2 | Alta | Backlog |
 | B005 | Capítulo 3 | 2 | Alta | Backlog |
 | B006 | Capítulo 4 | 2 | Alta | Backlog |

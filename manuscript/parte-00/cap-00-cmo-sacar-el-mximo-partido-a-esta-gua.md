@@ -2,8 +2,8 @@
 capitulo: 00
 titulo: "Cómo sacar el máximo partido a esta guía"
 parte: "Parte 0. Cómo utilizar este libro"
-estado: borrador          # borrador | revision-tecnica | revision-editorial | publicado
-version: 0.2
+estado: revision-tecnica # borrador | revision-tecnica | revision-editorial | publicado
+version: 1.0
 acto: "Comprender"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 ---
 
@@ -48,7 +48,7 @@ El libro está diseñado para recorrerse completo, pero también para recorrerse
 |---|---|---|---|
 | Rápida | 20 h | Quiere resultados inmediatos con una base sólida | 0, 1–5, 8, 10, 12 + 1 laboratorio |
 | Profesional | 60 h | Usa IA de forma habitual en su trabajo | 0–18, una especialización de la Parte V, 27, 28 + 2 laboratorios |
-| Experto | 120 h | Quiere dominar la obra completa | Los 31 capítulos + los 7 laboratorios |
+| Experto | 120 h | Quiere dominar la obra completa | Capítulos 0–31 (los 32 capítulos de la obra) + los 7 laboratorios |
 | Empresa | Según necesidad | Evalúa o dirige la adopción de IA en su organización | 0–5, 8, 11–15, 26, 28–30 |
 | Ciberseguridad | Según necesidad | Trabaja en un SOC o en seguridad de la información | 0–15, 25, 27, 28–30 + Laboratorio 3 |
 | Desarrollo | Según necesidad | Se dedica al desarrollo de software | 0–18, 20, 27 + Laboratorios 2 y 7 |
@@ -125,7 +125,7 @@ El repositorio evoluciona junto al libro: nuevas ediciones añaden material en l
 - El libro admite seis rutas de lectura (rápida, profesional, experto, empresa, ciberseguridad, desarrollo); todas comparten la Parte 0 y la Parte I como base.
 - Elegir una ruta no es comprometerse para siempre: puedes ampliarla en cualquier momento sin perder el hilo narrativo.
 - No se requiere formación técnica previa para la ruta principal; sí se requiere disposición para practicar.
-- La ficha de apertura, el cierre normalizado y la iconografía se repiten en los 31 capítulos: aprenderlos aquí ahorra tiempo en el resto del libro.
+- La ficha de apertura, el cierre normalizado y la iconografía se repiten en todos los capítulos de la obra: aprenderlos aquí ahorra tiempo en el resto del libro.
 - El repositorio companion amplía la práctica con prompts y laboratorios; conviene clonarlo antes del Capítulo 1 y actualizarlo a medida que se incorporan recursos.
 
 ### ⚠ Errores frecuentes (síntesis)

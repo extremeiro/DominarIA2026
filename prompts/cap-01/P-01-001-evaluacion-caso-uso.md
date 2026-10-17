@@ -31,3 +31,4 @@ Caso a evaluar:
 
 ## Resultado comentado
 El prompt obliga al modelo a adoptar una postura analítica y no complaciente, categorizando objetivamente si la solución requiere IA generativa o si una simple consulta SQL o regla condicional es más eficiente, económica y segura.
+

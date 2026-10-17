@@ -1,0 +1,10 @@
+%% Figura 2.1 — Pipeline interno de inferencia en un LLM
+%% Tipo: Flujo — proceso de transformación
+flowchart TD
+    A["<b>Texto de entrada</b><br/>(Prompt del usuario)"] --> B["<b>Tokenización</b><br/>Segmentación en tokens discretos (BPE)"]
+    B --> C["<b>Capa de Embeddings</b><br/>Conversión a vectores continuos + posición"]
+    C --> D["<b>Bloques Transformer</b><br/>Mecanismo de autoatención contextual"]
+    D --> E["<b>Capa de salida (Logits)</b><br/>Distribución probabilística sobre vocabulario"]
+    E --> F["<b>Muestreo (Sampling)</b><br/>Selección según temperatura y top-p"]
+    F --> G["<b>Token generado</b>"]
+    G -.->|"Bucle autorregresivo<br/>(se añade a la secuencia)"| C

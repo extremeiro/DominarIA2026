@@ -1,5 +1,10 @@
 %% Tipo: Proceso — actividades y decisiones
-flowchart TD
-    A[Inicio] --> B{¿Condición?}
-    B -- Sí --> C[Actividad]
-    B -- No --> D[Alternativa]
+%% Estilo: `salida` para el resultado final; `acento` para el paso clave.
+flowchart TB
+    A["<b>Inicio</b>"] --> B{"¿Condición?"}
+    B -->|"sí"| C["<b>Actividad</b><br/>detalle"]
+    B -->|"no"| D["<b>Alternativa</b><br/>detalle"]
+    C --> F["<b>Resultado</b>"]
+    D --> F
+    class C acento
+    class F salida

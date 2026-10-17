@@ -14,6 +14,7 @@ La primera línea del .mmd aporta el pie de figura:
 - Portal MkDocs: hooks/mermaid_inline.py sustituye la referencia por un bloque
   ```mermaid que Material dibuja en el navegador.
 """
+import json
 import os
 import re
 import shutil
@@ -22,6 +23,7 @@ from pathlib import Path
 
 from common import ROOT
 
+STYLE = ROOT / "diagrams" / "estilo" / "mermaid.json"  # tema común (Guía Editorial §6)
 REF_RE = re.compile(r"^[ \t]*`(diagrams/[\w./-]+\.mmd)`[ \t]*$", re.M)
 CAPTION_RE = re.compile(r"^%%\s*(Figura\s+[\d.]+\s*[—–-].+?)\s*$")
 
@@ -66,10 +68,14 @@ def render_png(mmd: Path, out_dir: Path, mmdc: list[str]) -> Path:
     """Renderiza un .mmd a PNG (caché por fecha de modificación)."""
     out_dir.mkdir(parents=True, exist_ok=True)
     png = out_dir / f"{mmd.stem}.png"
-    if png.exists() and png.stat().st_mtime >= mmd.stat().st_mtime:
+    newest = max(mmd.stat().st_mtime, STYLE.stat().st_mtime if STYLE.exists() else 0)
+    if png.exists() and png.stat().st_mtime >= newest:
         return png
+    # -w amplio para que mmdc no reduzca el diagrama; -s 2 para impresión
     cmd = [*mmdc, "-i", str(mmd), "-o", str(png),
-           "-b", "white", "-s", "2", "-w", "1400"]
+           "-b", "white", "-s", "2", "-w", "1600"]
+    if STYLE.exists():
+        cmd += ["-c", str(STYLE)]
     puppeteer_cfg = os.environ.get("MMDC_PUPPETEER_CONFIG")
     if puppeteer_cfg:
         cmd += ["-p", puppeteer_cfg]
@@ -89,7 +95,7 @@ def size_attr(png: Path) -> str:
     """Tamaño de la figura en la página: las verticales se limitan por altura
     (Word y LaTeX solo reducen por anchura y las cortarían al pie de página)."""
     w, h = png_size(png)
-    return "{height=15cm}" if h > w * 1.1 else "{width=100%}"
+    return "{height=17cm}" if h > w * 1.1 else "{width=100%}"
 
 
 def expand_for_export(text: str, out_dir: Path, mmdc: list[str]) -> str:
@@ -109,6 +115,11 @@ def expand_for_web(text: str, root: Path = ROOT) -> str:
         mmd = root / m.group(1)
         if not mmd.exists():
             return m.group(0)
-        return (f"```mermaid\n{mermaid_source(mmd)}\n```\n\n"
+        style = root / "diagrams" / "estilo" / "mermaid.json"
+        front = ""
+        if style.exists():
+            cfg = json.dumps(json.loads(style.read_text(encoding="utf-8")), ensure_ascii=False)
+            front = f"---\nconfig: {cfg}\n---\n"
+        return (f"```mermaid\n{front}{mermaid_source(mmd)}\n```\n\n"
                 f"*{caption(mmd)}*")
     return REF_RE.sub(repl, text)

@@ -1,0 +1,40 @@
+{
+  "theme": "base",
+  "fontFamily": "'DejaVu Sans Mono', Consolas, 'Courier New', monospace",
+  "themeVariables": {
+    "fontFamily": "'DejaVu Sans Mono', Consolas, 'Courier New', monospace",
+    "fontSize": "15px",
+    "background": "#FFFFFF",
+    "primaryColor": "#FFFFFF",
+    "primaryTextColor": "#111827",
+    "primaryBorderColor": "#374151",
+    "secondaryColor": "#F3F4F6",
+    "tertiaryColor": "#F9FAFB",
+    "lineColor": "#6B7280",
+    "textColor": "#111827",
+    "mainBkg": "#FFFFFF",
+    "nodeBorder": "#374151",
+    "clusterBkg": "#F9FAFB",
+    "clusterBorder": "#D1D5DB",
+    "titleColor": "#374151",
+    "edgeLabelBackground": "#FFFFFF",
+    "noteBkgColor": "#F3F4F6",
+    "noteBorderColor": "#9CA3AF",
+    "actorBkg": "#FFFFFF",
+    "actorBorder": "#374151",
+    "signalColor": "#374151",
+    "quadrant1Fill": "#F3F4F6",
+    "quadrant2Fill": "#F9FAFB",
+    "quadrant3Fill": "#FFFFFF",
+    "quadrant4Fill": "#F9FAFB"
+  },
+  "themeCSS": ".node rect, .node polygon, .node circle, .node path { stroke-width: 1.5px; } .node rect { rx: 4px; ry: 4px; } .edgePath .path, .flowchart-link { stroke-width: 1.5px; } .edgeLabel { color: #4B5563; font-size: 13px; } .cluster rect { stroke-dasharray: 4 3; rx: 6px; ry: 6px; } .cluster-label .nodeLabel, .cluster span { color: #374151; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; font-size: 12px; } .node.acento rect, .node.acento polygon, .node.acento circle { fill: #0B5CAD !important; stroke: #0B5CAD !important; } .node.acento .nodeLabel, .node.acento span, .node.acento p { color: #FFFFFF !important; fill: #FFFFFF !important; } .node.suave rect, .node.suave polygon { fill: #F3F4F6 !important; stroke: #9CA3AF !important; } .node.suave .nodeLabel, .node.suave p { color: #374151 !important; } .node.salida rect, .node.salida polygon { fill: #FFFFFF !important; stroke: #0B5CAD !important; stroke-width: 2px !important; } .node.salida .nodeLabel, .node.salida p { color: #0B5CAD !important; }",
+  "flowchart": {
+    "curve": "basis",
+    "nodeSpacing": 30,
+    "rankSpacing": 35,
+    "padding": 14,
+    "htmlLabels": true,
+    "wrappingWidth": 320
+  }
+}

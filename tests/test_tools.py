@@ -1,4 +1,5 @@
 """Pruebas unitarias de las herramientas editoriales."""
+import json
 import sys
 import unittest
 from pathlib import Path
@@ -55,7 +56,8 @@ class DiagramTests(unittest.TestCase):
 
     def test_web_expansion_produces_mermaid_fence(self):
         out = diagrams.expand_for_web(self.REF)
-        self.assertIn("```mermaid\nflowchart TD", out)
+        self.assertIn("```mermaid\n---\nconfig: {", out)
+        self.assertRegex(out, r"---\nflowchart (TB|TD|LR)")
         self.assertIn("*Figura 2.1 — ", out)
         self.assertNotIn("%%", out)
 
@@ -74,8 +76,13 @@ class DiagramTests(unittest.TestCase):
             f.write_bytes(b"\x89PNG\r\n\x1a\n" + struct.pack(">I", 13) + b"IHDR" + ihdr
                           + struct.pack(">I", zlib.crc32(b"IHDR" + ihdr)))
             return f
-        self.assertEqual(diagrams.size_attr(png(400, 1200)), "{height=15cm}")
+        self.assertEqual(diagrams.size_attr(png(400, 1200)), "{height=17cm}")
         self.assertEqual(diagrams.size_attr(png(1400, 500)), "{width=100%}")
+
+    def test_style_theme_is_valid_and_monochrome_plus_accent(self):
+        cfg = json.loads(diagrams.STYLE.read_text(encoding="utf-8"))
+        self.assertEqual(cfg["theme"], "base")
+        self.assertIn(".node.acento", cfg["themeCSS"])
 
     def test_export_fails_on_missing_diagram(self):
         with self.assertRaises(SystemExit):

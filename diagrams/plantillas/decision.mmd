@@ -1,4 +1,9 @@
 %% Tipo: Decisión — árbol
-flowchart TD
-    Q{Criterio principal} -->|Opción 1| R1[Resultado 1]
-    Q -->|Opción 2| R2[Resultado 2]
+%% Estilo: la pregunta en `acento`; etiquetas de rama cortas (≤ 4 palabras).
+flowchart TB
+    Q{"Criterio principal"}
+    R1["<b>Resultado 1</b><br/>cuándo aplica"]
+    R2["<b>Resultado 2</b><br/>cuándo aplica"]
+    Q -->|"opción 1"| R1
+    Q -->|"opción 2"| R2
+    class Q acento

@@ -1,4 +1,13 @@
 %% Tipo: Arquitectura — componentes y relaciones
+%% Estilo: título en negrita + 1–2 líneas de detalle; `acento` solo en el componente
+%% protagonista; `suave` para componentes externos o de contexto.
 flowchart LR
-    A[Componente A] --> B[Componente B]
-    B --> C[(Datos)]
+    U["<b>Usuario</b><br/>cliente web"]
+    subgraph S ["Sistema"]
+        A["<b>Componente A</b><br/>responsabilidad"]
+        B["<b>Componente B</b><br/>responsabilidad"]
+        C[("<b>Datos</b><br/>almacén")]
+    end
+    U --> A --> B --> C
+    class A acento
+    class U suave

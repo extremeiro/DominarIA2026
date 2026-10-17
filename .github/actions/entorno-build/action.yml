@@ -22,7 +22,7 @@ runs:
     - name: mermaid-cli (diagramas .mmd -> PNG)
       shell: bash
       run: |
-        npm install -g @mermaid-js/mermaid-cli@11.4.2
+        npm install -g @mermaid-js/mermaid-cli@11.16.0
         # Ubuntu 24.04 restringe el sandbox de Chromium (AppArmor)
         echo '{"args":["--no-sandbox"]}' > "$RUNNER_TEMP/puppeteer.json"
         echo "MMDC_PUPPETEER_CONFIG=$RUNNER_TEMP/puppeteer.json" >> "$GITHUB_ENV"

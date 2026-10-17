@@ -20,12 +20,17 @@ Plataforma editorial tratada como producto software. **Arquitectura congelada (v
 ```bash
 python3 tools/create_chapter.py NN parte-XX "Título"   # nuevo capítulo + prompts/cap-NN/
 python3 tools/create_lab.py N "Título"                 # nuevo laboratorio
-python3 tools/create_diagram.py NN YY tipo "slug"      # diagrama desde plantilla normalizada
+python3 tools/create_diagram.py NN YY tipo "Título"    # diagrama desde plantilla (con pie Figura X.Y)
 python3 tools/validate_book.py [--strict]              # flujo calidad (el que ejecuta la CI)
 python3 tools/build_book.py [all|docx|epub|html|pdf]   # exportaciones Pandoc
 python3 tools/publish.py X.Y "Resumen de la edición"  # valida, construye, anota y etiqueta
 python3 -m unittest discover -s tests -v               # pruebas de las herramientas
 ```
+
+**Requisitos de build:** Pandoc, mermaid-cli (`npm install -g @mermaid-js/mermaid-cli`)
+para los diagramas y, para PDF, Tectonic o XeLaTeX con las fuentes DejaVu y Symbola
+(iconografía). Detalle en `diagrams/README.md`; la CI los instala con
+`.github/actions/entorno-build`.
 
 La validación normal admite avisos de esqueletos durante la redacción. La
 validación `--strict` convierte esos avisos en error y se utiliza para publicar.

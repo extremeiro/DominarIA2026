@@ -18,3 +18,5 @@ markdown_extensions:
           class: mermaid
           format: !!python/name:pymdownx.superfences.fence_code_format
 plugins: [search]
+hooks:
+  - tools/mkdocs_hooks.py

@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 
 import build_book
+import diagrams
 import create_chapter
 import publish
 import validate_book
@@ -37,6 +38,37 @@ class BuildTests(unittest.TestCase):
     def test_pdf_engine_is_required(self, _which):
         with self.assertRaises(SystemExit):
             build_book.require_pdf_engine()
+
+
+class DiagramTests(unittest.TestCase):
+    REF = "Texto.\n\n`diagrams/cap-02-fig-01-pipeline-llm.mmd`\n\nMás texto con `diagrams/x.mmd` en línea."
+
+    def test_only_standalone_references_are_detected(self):
+        self.assertEqual(
+            diagrams.references(self.REF),
+            ["diagrams/cap-02-fig-01-pipeline-llm.mmd"],
+        )
+
+    def test_caption_comes_from_header_comment(self):
+        mmd = ROOT / "diagrams" / "cap-02-fig-01-pipeline-llm.mmd"
+        self.assertTrue(diagrams.caption(mmd).startswith("Figura 2.1 — "))
+
+    def test_web_expansion_produces_mermaid_fence(self):
+        out = diagrams.expand_for_web(self.REF)
+        self.assertIn("```mermaid\nflowchart TD", out)
+        self.assertIn("*Figura 2.1 — ", out)
+        self.assertNotIn("%%", out)
+
+    @patch("diagrams.shutil.which", return_value=None)
+    def test_mmdc_is_required_without_override(self, _which):
+        with patch.dict("os.environ", {}, clear=False) as env:
+            env.pop("MMDC", None)
+            with self.assertRaises(SystemExit):
+                diagrams.find_mmdc()
+
+    def test_export_fails_on_missing_diagram(self):
+        with self.assertRaises(SystemExit):
+            diagrams.expand_for_export("`diagrams/no-existe.mmd`", ROOT / "build", ["mmdc"])
 
 
 class ValidatorTests(unittest.TestCase):

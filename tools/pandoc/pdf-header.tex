@@ -1,0 +1,10 @@
+% pdf-header.tex — ajustes de maquetación para la salida PDF (XeLaTeX / Tectonic).
+% Pies de figura: la numeración "Figura X.Y" la aporta el propio .mmd; se
+% suprime el contador automático de LaTeX para no duplicarla.
+\usepackage{caption}
+\captionsetup[figure]{labelformat=empty}
+% Bloques de código y prompts: ajuste de línea en lugar de desbordar el margen.
+\usepackage{fvextra}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{breaklines,breakanywhere,commandchars=\\\{\}}
+% Iconografía editorial (ver iconos-pdf.lua): fuente de símbolos monocroma.
+\newfontfamily\iconfont{Symbola}

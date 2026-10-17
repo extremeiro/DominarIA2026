@@ -162,6 +162,10 @@ def main():
     for mmd in (ROOT / "diagrams").glob("*.mmd"):
         if not re.match(r"cap-\d{2}-fig-\d{2}-[a-z0-9-]+\.mmd$", mmd.name):
             WARN.append(f"diagrams/{mmd.name}: no sigue la nomenclatura cap-XX-fig-YY-slug.mmd")
+        # Pie de figura obligatorio: lo usan los exportables y el portal
+        first = mmd.read_text(encoding="utf-8").lstrip().splitlines()[:1]
+        if not first or not re.match(r"%%\s*Figura\s+[\d.]+\s*[—–-]\s*\S", first[0]):
+            ERR.append(f"diagrams/{mmd.name}: falta la cabecera '%% Figura X.Y — Título' (pie de figura)")
 
     state_summary = " · ".join(
         f"{state}={states.get(state, 0)}" for state in ESTADOS

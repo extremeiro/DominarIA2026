@@ -1,4 +1,6 @@
 exports/*
+build/
+__pycache__/
 !exports/.gitkeep
 website/site/
 site/

@@ -9,17 +9,8 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: {python-version: '3.12'}
-      - name: Instalar pandoc y tectonic
-        run: |
-          sudo apt-get update && sudo apt-get install -y pandoc
-          curl --proto '=https' --tlsv1.2 -fsSL https://tectonic.newton.computer/install.sh | sh
-          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
-      - name: Verificar herramientas
-        run: |
-          pandoc --version
-          tectonic --version
+      - name: Entorno de build (pandoc, tectonic, mermaid-cli, fuentes)
+        uses: ./.github/actions/entorno-build
       - name: Pruebas de herramientas
         run: python3 -m unittest discover -s tests -v
       - name: Validar (estricto)

@@ -1,0 +1,34 @@
+name: Entorno de build editorial
+description: Pandoc, Tectonic, mermaid-cli y fuentes necesarias para tools/build_book.py
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with: {python-version: '3.12'}
+    - uses: actions/setup-node@v4
+      with: {node-version: '20'}
+    - name: Pandoc y fuentes (texto DejaVu + iconos Symbola)
+      shell: bash
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y pandoc fonts-dejavu fonts-symbola
+    - name: Tectonic (motor PDF)
+      shell: bash
+      run: |
+        # install.sh deja el binario en el directorio actual
+        mkdir -p "$HOME/.local/bin" && cd "$HOME/.local/bin"
+        curl --proto '=https' --tlsv1.2 -fsSL https://tectonic.newton.computer/install.sh | sh
+        echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+    - name: mermaid-cli (diagramas .mmd -> PNG)
+      shell: bash
+      run: |
+        npm install -g @mermaid-js/mermaid-cli@11.4.2
+        # Ubuntu 24.04 restringe el sandbox de Chromium (AppArmor)
+        echo '{"args":["--no-sandbox"]}' > "$RUNNER_TEMP/puppeteer.json"
+        echo "MMDC_PUPPETEER_CONFIG=$RUNNER_TEMP/puppeteer.json" >> "$GITHUB_ENV"
+    - name: Verificar herramientas
+      shell: bash
+      run: |
+        pandoc --version | head -1
+        tectonic --version
+        mmdc --version

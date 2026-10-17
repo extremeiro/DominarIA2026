@@ -66,6 +66,17 @@ class DiagramTests(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 diagrams.find_mmdc()
 
+    def test_tall_figures_are_limited_by_height(self):
+        import struct, tempfile, zlib
+        def png(w, h):
+            ihdr = struct.pack(">IIBBBBB", w, h, 8, 2, 0, 0, 0)
+            f = Path(tempfile.mkstemp(suffix=".png")[1])
+            f.write_bytes(b"\x89PNG\r\n\x1a\n" + struct.pack(">I", 13) + b"IHDR" + ihdr
+                          + struct.pack(">I", zlib.crc32(b"IHDR" + ihdr)))
+            return f
+        self.assertEqual(diagrams.size_attr(png(400, 1200)), "{height=15cm}")
+        self.assertEqual(diagrams.size_attr(png(1400, 500)), "{width=100%}")
+
     def test_export_fails_on_missing_diagram(self):
         with self.assertRaises(SystemExit):
             diagrams.expand_for_export("`diagrams/no-existe.mmd`", ROOT / "build", ["mmdc"])

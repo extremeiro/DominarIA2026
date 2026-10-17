@@ -78,6 +78,20 @@ def render_png(mmd: Path, out_dir: Path, mmdc: list[str]) -> Path:
     return png
 
 
+def png_size(png: Path) -> tuple[int, int]:
+    """Ancho y alto de un PNG leyendo la cabecera IHDR (sin dependencias)."""
+    with png.open("rb") as fh:
+        head = fh.read(24)
+    return int.from_bytes(head[16:20], "big"), int.from_bytes(head[20:24], "big")
+
+
+def size_attr(png: Path) -> str:
+    """Tamaño de la figura en la página: las verticales se limitan por altura
+    (Word y LaTeX solo reducen por anchura y las cortarían al pie de página)."""
+    w, h = png_size(png)
+    return "{height=15cm}" if h > w * 1.1 else "{width=100%}"
+
+
 def expand_for_export(text: str, out_dir: Path, mmdc: list[str]) -> str:
     """Sustituye cada referencia .mmd por una figura Markdown con pie."""
     def repl(m: re.Match) -> str:
@@ -85,7 +99,7 @@ def expand_for_export(text: str, out_dir: Path, mmdc: list[str]) -> str:
         if not mmd.exists():
             raise SystemExit(f"ERROR: diagrama referenciado inexistente: {m.group(1)}")
         png = render_png(mmd, out_dir, mmdc)
-        return f"![{caption(mmd)}]({png.as_posix()})"
+        return f"![{caption(mmd)}]({png.as_posix()}){size_attr(png)}"
     return REF_RE.sub(repl, text)
 
 

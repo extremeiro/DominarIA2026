@@ -29,7 +29,7 @@ acto: "Comprender"        # Comprender | Trabajar | Organizar | Aplicar | Gobern
 
 Los modelos de lenguaje no leen palabras completas ni analizan caracteres tipográficos aislados. Su unidad atómica de procesamiento es el **token**: un fragmento numérico que representa secuencias frecuentes de caracteres aprendidas estadísticamente a partir de enormes volúmenes de texto.
 
-La gran mayoría de los LLMs actuales utilizan algoritmos de compresión subléxica como *Byte-Pair Encoding* (BPE) o variantes basadas en bytes. Estos métodos comienzan con los caracteres elementales y fusionan progresivamente los pares más habituales hasta formar un vocabulario cerrado (típicamente entre 32.000 y 128.000 tokens únicos).
+La gran mayoría de los LLMs actuales utilizan algoritmos de compresión subléxica como *Byte-Pair Encoding* (BPE) o variantes basadas en bytes. Estos métodos comienzan con los caracteres elementales y fusionan progresivamente los pares más habituales hasta formar un vocabulario cerrado (en los modelos actuales, desde unas 32.000 hasta más de 250.000 entradas: unas 100.000 en `cl100k_base` de GPT-4, unas 200.000 en `o200k_base` de GPT-4o y más de 250.000 en la familia Gemma).
 
 Esta segmentación tiene tres consecuencias directas para el diseño de soluciones:
 
@@ -110,7 +110,7 @@ El salto de un generador de texto pasivo a un motor de automatización operativa
 
 Un modelo de lenguaje, por diseño probabilístico, no puede realizar cálculos matemáticos complejos con fiabilidad absoluta, consultar cotizaciones bursátiles de hoy ni modificar registros en una base de datos interna. Las herramientas resuelven esta limitación dotando al modelo de "manos y ojos" en el mundo exterior.
 
-El ciclo de ejecución de una llamada a herramientas sigue cuatro pasos deterministas:
+El ciclo de ejecución de una llamada a herramientas sigue cuatro pasos:
 
 1. **Definición de interfaz:** El programador suministra al modelo, junto al prompt, un esquema formal (habitualmente en formato JSON Schema) que describe las funciones disponibles, sus parámetros y su propósito.
 2. **Decisión del modelo:** Cuando el modelo detecta que para responder a la petición del usuario necesita información externa o una acción concreta, interrumpe la generación textual normal y emite un objeto estructurado que especifica la función elegida y los argumentos exactos.
@@ -121,11 +121,11 @@ El ciclo de ejecución de una llamada a herramientas sigue cuatro pasos determin
 
 A medida que el ecosistema de herramientas creció, surgió un problema de integración clásico: cada proveedor de modelos y cada plataforma definían su propio formato propietario para declarar y conectar herramientas. Construir conectores personalizados para cada combinación de modelo y base de datos resultaba insostenible.
 
-Para resolver esta fragmentación ha emergido el estándar abierto **Model Context Protocol (MCP)**, promovido inicialmente por Anthropic y adoptado con rapidez por la industria en 2025 y 2026.
+Para resolver esta fragmentación ha emergido el estándar abierto **Model Context Protocol (MCP)**, publicado por Anthropic en noviembre de 2024, adoptado con rapidez por la industria y donado en diciembre de 2025 a la Agentic AI Foundation, bajo el paraguas de la Linux Foundation.
 
 MCP actúa como el equivalente al conector USB-C o al protocolo *Language Server Protocol* (LSP) en desarrollo de software:
 
-- Establece una arquitectura estándar cliente-servidor donde una aplicación anfitriona (el cliente MCP, como un entorno de desarrollo o un agente) puede comunicarse con múltiples servidores MCP independientes mediante transporte local (stdio) o remoto (SSE/HTTP).
+- Establece una arquitectura estándar cliente-servidor donde una aplicación anfitriona (el cliente MCP, como un entorno de desarrollo o un agente) puede comunicarse con múltiples servidores MCP independientes mediante transporte local (stdio) o remoto (*Streamable HTTP*, que desde la revisión 2025-03-26 de la especificación sustituye al transporte HTTP+SSE original, hoy obsoleto).
 - Cada servidor MCP expone tres tipos estandarizados de capacidades: **Recursos** (datos legibles como archivos o logs), **Herramientas** (funciones ejecutables con efectos secundarios) y **Prompts** (plantillas contextualizadas prediseñadas).
 
 El Capítulo 13 profundizará en el despliegue práctico de servidores MCP y su integración en pipelines de automatización empresarial.
@@ -166,7 +166,7 @@ A diferencia de una simple llamada de pregunta-respuesta, un agente opera con au
 
 ### 💡 Buenas prácticas
 
-- Emplea librerías como Tiktoken para auditar el consumo exacto de tokens antes de despachar peticiones a modelos comerciales.
+- Mide el consumo con el tokenizador del proveedor que vayas a usar: Tiktoken solo es exacto para modelos de OpenAI; para Claude utiliza el endpoint de recuento de tokens de la API de Anthropic y para Gemini el método `countTokens`.
 - Define esquemas JSON estrictos con descripciones semánticas claras al exponer herramientas a un modelo de lenguaje.
 - Utiliza modelos ligeros para tareas de extracción o resumen intermedio antes de alimentar al modelo principal.
 - Adopta el estándar MCP para evitar construir integraciones punto a punto que generen deuda técnica a largo plazo.
@@ -175,7 +175,7 @@ A diferencia de una simple llamada de pregunta-respuesta, un agente opera con au
 
 1. Utiliza el prompt normativo `P-02-001` en tu asistente habitual y analiza las diferencias en la descomposición en tokens de palabras compuestas técnicas frente a palabras comunes. *(Pauta de solución: revisa la explicación del algoritmo BPE en la sección 02.1).*
 2. Diseña sobre papel el esquema JSON de una herramienta hipotética que permita a un modelo consultar el estado de una orden de compra en un sistema ERP. Define nombre, descripción, parámetros requeridos y tipos de datos. *(Pauta de solución: sigue el ciclo de cuatro pasos de la sección 02.5).*
-3. Abre el archivo `diagrams/cap-02-fig-01-pipeline-llm.mmd` y rastrea mentalmente qué ocurre entre la capa de autoatención y la selección final del token. *(Pauta de solución: contrasta el flujo con la descripción de logits y temperatura de la sección 02.3).*
+3. Abre el archivo `diagrams/cap-02-fig-01-pipeline-llm.mmd` y rastrea mentalmente qué ocurre entre la capa de autoatención y la selección final del token. *(Pauta de solución: contrasta el flujo con el modelado autorregresivo y el muestreo por temperatura descritos en la sección 01.2).*
 
 ### 🧪 Laboratorio relacionado
 
@@ -190,7 +190,8 @@ A diferencia de una simple llamada de pregunta-respuesta, un agente opera con au
 
 ### 📖 Documentación oficial
 
-- Anthropic — Model Context Protocol (MCP) Specification: <https://modelcontextprotocol.io> — consultado 2026-07-30
+- Model Context Protocol — Especificación oficial (transportes, revisión 2025-03-26): <https://modelcontextprotocol.io/specification/2025-03-26/basic/transports> — consultado 2026-10-17
+- Anthropic — Donating the Model Context Protocol and establishing the Agentic AI Foundation: <https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation> — consultado 2026-10-17
 - OpenAI Documentation — Function Calling and Tool Use Guide: <https://platform.openai.com/docs/guides/function-calling> — consultado 2026-07-30
 
 <!-- Conexión narrativa: comprendida la arquitectura y los mecanismos que operan bajo el capó de los LLMs, el Capítulo 3 aborda el factor determinante para el éxito profesional: la mentalidad de trabajo, transitando de una postura pasiva de consumidor a una disciplina activa de creador y arquitecto. -->

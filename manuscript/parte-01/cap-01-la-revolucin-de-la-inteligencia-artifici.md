@@ -27,7 +27,7 @@ acto: "Comprender"        # Comprender | Trabajar | Organizar | Aplicar | Gobern
 
 ## 01.1 Evolución de la IA
 
-La inteligencia artificial moderna no surgió de forma repentina con los asistentes de chat actuales. Es el resultado de más de siete décadas de evolución marcadas por tres cambios fundamentales en la forma de construir sistemas computacionales: reglas explícitas, extracción estadística de patrones y modelos fundacionales masivos.
+La inteligencia artificial moderna no surgió de forma repentina con los asistentes de chat actuales. Es el resultado de más de siete décadas de evolución que pueden ordenarse en cuatro etapas según cómo se construyen los sistemas: reglas explícitas, aprendizaje estadístico, aprendizaje profundo y modelos fundacionales.
 
 Durante la primera etapa (décadas de 1950 a 1980), conocida como **IA simbólica** o sistemas expertos, los programadores intentaban codificar el conocimiento humano mediante árboles de reglas condicionales directas (`si ocurre A y B, ejecuta C`). Aunque este enfoque resolvió problemas de deducción formal y cálculo matemático estricto, fracasó al enfrentarse a la ambigüedad, la percepción del mundo real y el procesamiento del lenguaje natural.
 
@@ -147,7 +147,7 @@ Diseñar soluciones fiables exige conocer con igual precisión lo que la tecnolo
 
 1. Selecciona tres tareas habituales de tu jornada laboral y clasifícalas según deban resolverse mediante programación clásica/determinista, mediante IA generativa o mediante un modelo híbrido. Justifica tu criterio apoyándote en la sección 01.4. *(Pauta de solución: revisa los criterios del prompt P-01-001 en el companion).*
 2. Ejecuta una consulta con tu asistente habitual solicitándole un cálculo numérico complejo de varios pasos y observa si comete fallos lógicos. A continuación, indícale que escriba y ejecute un script en Python para resolverlo y compara la fiabilidad de ambos resultados. *(Pauta de solución: observa cómo el uso de herramientas mitiga las limitaciones matemáticas del modelado autorregresivo).*
-3. Localiza el diagrama `diagrams/cap-01-fig-01-evolucion-ia.mmd` en el repositorio y visualízalo con un visor de Mermaid para identificar los cuatro hitos evolutivos. *(Pauta de solución: el archivo fuente se ubica en la carpeta de diagramas del repositorio companion).*
+3. Localiza el diagrama `diagrams/cap-01-fig-01-evolucion-ia.mmd` en el repositorio y visualízalo con un visor de Mermaid para identificar las cuatro etapas evolutivas. *(Pauta de solución: el archivo fuente se ubica en la carpeta de diagramas del repositorio companion).*
 
 ### 🧪 Laboratorio relacionado
 
@@ -161,8 +161,8 @@ Diseñar soluciones fiables exige conocer con igual precisión lo que la tecnolo
 
 ### 📖 Documentación oficial
 
-- Anthropic Research — Core Views on AI Safety: <https://www.anthropic.com/research> — consultado 2026-07-30
-- Google DeepMind — Technical Reports & Architecture Insights: <https://deepmind.google/research> — consultado 2026-07-30
-- OpenAI Research — GPT Architecture and Post-Training Methods: <https://openai.com/research> — consultado 2026-07-30
+- Anthropic — Core Views on AI Safety: <https://www.anthropic.com/news/core-views-on-ai-safety> — consultado 2026-07-30
+- Google DeepMind — Research: <https://deepmind.google/research/> — consultado 2026-07-30
+- OpenAI — Research: <https://openai.com/research/> — consultado 2026-07-30
 
 <!-- Conexión narrativa: comprendida la perspectiva evolutiva y la naturaleza probabilística de los modelos fundacionales, el Capítulo 2 profundiza en la mecánica interna que hace posible su funcionamiento: qué son los tokens, cómo se construyen los embeddings, el funcionamiento de la ventana de contexto y la gestión de la memoria operativa. -->

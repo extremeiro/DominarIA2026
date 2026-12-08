@@ -4,6 +4,7 @@ Formato basado en Keep a Changelog. Versionado descrito en `PROJECT_CHARTER.md` 
 
 ## [No publicado]
 ### Añadido
+- Capítulo 4 v1.0 (borrador completo, 2026-12-08): seis elementos del prompt (rol, instrucción, contexto y datos, formato, restricciones, criterios de éxito), límites del rol según Zheng et al. (2024) y comportamiento ante falta de información. Companion: `P-04-001`, `P-04-002`, Figura 4.1 y soluciones. `templates/prompt.md` incorpora las etiquetas `[Datos]`, `[Restricciones]` y `[Criterios]`.
 - Capítulo 3 v1.0 (borrador completo, 2026-12-08): consumidor y creador, práctica deliberada, pensamiento crítico y sesgo de automatización, IA como compañero y frontera irregular de la productividad. Companion: `P-03-001`, `P-03-002`, Figura 3.1, plantilla de registro de experimentos y soluciones.
 - Registro de fuentes `docs/fuentes/registro-fuentes.md` (F01–F51) con niveles de confianza A1–C, regla de validación y estado de verificación (2026-12-08).
 - Capítulos 0–2 v1.2 actualizados con el registro de fuentes (2026-12-08): convención de fuentes y formación complementaria (cap. 0); NIST AI 600-1 y principios de IA responsable (cap. 1); ingeniería de contexto, inyección de prompts en herramientas y MCP, flujos frente a agentes y controles OWASP/Microsoft para agentes (cap. 2).

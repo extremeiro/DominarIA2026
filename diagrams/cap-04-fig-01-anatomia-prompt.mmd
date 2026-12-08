@@ -1,0 +1,18 @@
+%% Figura 4.1 — Anatomía de un prompt: seis elementos y la pregunta que responde cada uno
+%% Tipo: Comparación — elementos agrupados
+flowchart TB
+    subgraph Q ["Qué se pide"]
+        direction LR
+        R["<b>Rol</b><br/>¿Desde qué perspectiva<br/>y para quién?"]
+        I["<b>Instrucción</b><br/>¿Qué hay que hacer<br/>exactamente?"]
+        C["<b>Contexto y datos</b><br/>¿Qué necesita saber<br/>y sobre qué trabaja?"]
+    end
+    subgraph A ["Cómo debe ser la respuesta"]
+        direction LR
+        F["<b>Formato</b><br/>¿Qué forma tiene<br/>la respuesta?"]
+        X["<b>Restricciones</b><br/>¿Qué límites y qué hacer<br/>si falta información?"]
+        K["<b>Criterios de éxito</b><br/>¿Cómo sabremos<br/>que sirve?"]
+    end
+    Q --> A
+    class I acento
+    class K salida

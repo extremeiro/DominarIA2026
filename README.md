@@ -32,6 +32,12 @@ para los diagramas y, para PDF, Tectonic o XeLaTeX con las fuentes DejaVu y Symb
 (iconografía). Detalle en `diagrams/README.md`; la CI los instala con
 `.github/actions/entorno-build`.
 
+**Build local en Windows (MiKTeX):** `pwsh scripts/build-local.ps1 [-Target all|docx|epub|html|pdf]`.
+Requiere Python 3, Pandoc, Node.js y MiKTeX. El script instala mermaid-cli en una caché de
+usuario (`%LOCALAPPDATA%\DominarIA2026\build-tools`), obtiene Symbola del paquete oficial de
+Debian verificando su SHA-256, la hace visible a MiKTeX solo durante la build y restaura su
+configuración al terminar. `-Limpiar` borra la caché.
+
 La validación normal admite avisos de esqueletos durante la redacción. La
 validación `--strict` convierte esos avisos en error y se utiliza para publicar.
 

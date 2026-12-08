@@ -73,6 +73,30 @@ class DiagramTests(unittest.TestCase):
         self.assertIn("*Figura 2.1 — ", out)
         self.assertNotIn("%%", out)
 
+    def test_font_extraction_from_deb(self):
+        import io, tarfile, tempfile
+        import extraer_fuente_deb
+
+        def ar_member(name, body):
+            head = (f"{name:<16}{0:<12}{0:<6}{0:<6}{100644:<8}{len(body):<10}`\n").encode()
+            return head + body + (b"\n" if len(body) % 2 else b"")
+
+        tar_buf = io.BytesIO()
+        with tarfile.open(fileobj=tar_buf, mode="w:gz") as tar:
+            for path, data in [("./usr/share/fonts/truetype/Symbola_hint.ttf", b"FUENTE"),
+                               ("./usr/share/doc/README", b"texto")]:
+                info = tarfile.TarInfo(path); info.size = len(data)
+                tar.addfile(info, io.BytesIO(data))
+        deb = b"!<arch>\n" + ar_member("debian-binary", b"2.0\n") + ar_member("data.tar.gz", tar_buf.getvalue())
+        with tempfile.TemporaryDirectory() as d:
+            src = Path(d) / "x.deb"; src.write_bytes(deb)
+            out = extraer_fuente_deb.extraer(src, Path(d) / "fuentes")
+            self.assertEqual([f.name for f in out], ["Symbola_hint.ttf"])
+            self.assertEqual(out[0].read_bytes(), b"FUENTE")
+            src.write_bytes(b"no es un deb")
+            with self.assertRaises(SystemExit):
+                extraer_fuente_deb.extraer(src, Path(d) / "fuentes")
+
     def test_portal_links_outside_manuscript_point_to_repo(self):
         import mkdocs_hooks
         md = ("[Soluciones](../../exercises/cap-05/soluciones.md) · "

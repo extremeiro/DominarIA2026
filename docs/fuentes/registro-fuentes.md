@@ -140,6 +140,7 @@ Cubre tanto la seguridad de los sistemas de IA (*Security for AI*) como el uso d
 |---|---|
 | 0 | F01 (AI concepts), F03 (ML Crash Course), F05 (NetAcad); convención de fuentes basada en §1 |
 | 1 | F01 (AI concepts, AI-901: principios de IA responsable), F03 (módulo LLM), F31 (NIST AI 600-1) |
+| 9 | F01 (Copilot privacy, data protection and auditing, controls security and governance), F08 (Agent Skills), Linux Foundation (AAIF), agentskills.io; Polanyi 1966, Nonaka y Takeuchi 1995 |
 | 8 | F08 (context engineering), F01 (prompt engineering, Microsoft 365 Copilot release notes, Copilot Notebooks); Liu et al. 2024 |
 | 7 | F01 (Introduction to building AI agents), F02 (Bedrock AgentCore), F03 (Gemini models, Gemini Enterprise Agent Platform), F07 (models), F08 (models overview); HELM (Liang et al. 2023) y Chatbot Arena (Chiang et al. 2024). Sección 07.3 actualizable: revisar cada semestre |
 | 6 | §1 (niveles A1–C, adaptados para el lector), F01 (AI-901, Azure AI Fundamentals), F49 (Stanford AI Index 2026); bibliografía: Wineburg y McGrew 2019, Caulfield y Wineburg 2023, Mitchell et al. 2019, Knowles 1984 |

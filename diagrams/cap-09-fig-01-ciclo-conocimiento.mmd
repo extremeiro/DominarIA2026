@@ -1,0 +1,12 @@
+%% Figura 9.1 — Ciclo de transferencia de conocimiento experto a la IA
+%% Tipo: Proceso — ciclo iterativo
+flowchart LR
+    A["<b>1 · Criterio tácito</b><br/>Lo que la persona experta<br/>sabe pero no ha escrito"]
+    B["<b>2 · Externalizar</b><br/>Entrevista con casos<br/>aceptados y rechazados"]
+    C["<b>3 · Hacer explícito</b><br/>Estándares · plantillas ·<br/>ejemplos anotados"]
+    D["<b>4 · Empaquetar</b><br/>Memoria · brief · AGENTS.md ·<br/>skills · base corporativa"]
+    E["<b>5 · Aplicar y revisar</b><br/>El modelo aplica el criterio;<br/>se registran casos no cubiertos"]
+    A --> B --> C --> D --> E
+    E -.->|"nueva versión"| C
+    class C acento
+    class E salida

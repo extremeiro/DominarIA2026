@@ -14,10 +14,14 @@ runs:
         sudo apt-get install -y pandoc fonts-dejavu fonts-symbola
     - name: Tectonic (motor PDF)
       shell: bash
+      env:
+        TECTONIC_VERSION: '0.17.0'
       run: |
-        # install.sh deja el binario en el directorio actual
-        mkdir -p "$HOME/.local/bin" && cd "$HOME/.local/bin"
-        curl --proto '=https' --tlsv1.2 -fsSL https://tectonic.newton.computer/install.sh | sh
+        # Binario versionado de las releases de GitHub: el dominio del antiguo
+        # install.sh (tectonic.newton.computer) ya no resuelve.
+        mkdir -p "$HOME/.local/bin"
+        url="https://github.com/tectonic-typesetting/tectonic/releases/download/tectonic%40${TECTONIC_VERSION}/tectonic-${TECTONIC_VERSION}-x86_64-unknown-linux-gnu.tar.gz"
+        curl --proto '=https' --tlsv1.2 -fsSL "$url" | tar -xz -C "$HOME/.local/bin" tectonic
         echo "$HOME/.local/bin" >> "$GITHUB_PATH"
     - name: mermaid-cli (diagramas .mmd -> PNG)
       shell: bash

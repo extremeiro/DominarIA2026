@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pedido extraído de un correo (Capítulo 5, ejercicio 4)",
+  "type": "object",
+  "properties": {
+    "cliente": { "type": "string" },
+    "numero_pedido": { "type": "string" },
+    "producto": { "type": "string" },
+    "cantidad": { "type": ["integer", "null"] },
+    "fecha_entrega": {
+      "type": ["string", "null"],
+      "description": "Fecha AAAA-MM-DD solo si el correo la indica explícitamente; null si no consta o es relativa."
+    },
+    "direccion_entrega": { "type": ["string", "null"] }
+  },
+  "required": ["cliente", "numero_pedido", "producto", "cantidad", "fecha_entrega", "direccion_entrega"],
+  "additionalProperties": false
+}

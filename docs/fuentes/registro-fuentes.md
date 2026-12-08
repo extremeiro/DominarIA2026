@@ -140,6 +140,7 @@ Cubre tanto la seguridad de los sistemas de IA (*Security for AI*) como el uso d
 |---|---|
 | 0 | F01 (AI concepts), F03 (ML Crash Course), F05 (NetAcad); convención de fuentes basada en §1 |
 | 1 | F01 (AI concepts, AI-901: principios de IA responsable), F03 (módulo LLM), F31 (NIST AI 600-1) |
+| 5 | F01 (Prompt engineering techniques), F03 (Gemini prompt design strategies), F07 (prompt engineering, reasoning best practices, function calling), F08 (prompt engineering, structured outputs, define tools, writing tools for agents); bibliografía A3 del capítulo (13 artículos, de Brown 2020 a Huang 2024) |
 | 4 | F01 (System message design, Prompt engineering techniques, .NET), F03 (Gemini prompt design strategies), F07 (OpenAI prompt engineering), F08 (Anthropic prompt engineering); Zheng et al. 2024 (A3) |
 | 3 | F08 (AI Fluency, marco de Dakan y Feller); bibliografía A3 propia del capítulo (Ericsson 1993, Parasuraman y Manzey 2010, Dell'Acqua 2023, Brynjolfsson 2025, Bastani 2025, Lee 2025, Becker 2025) |
 | 2 | F01 (Security Adoption Framework), F03 (módulo LLM), F08 (context engineering, building effective agents), F34 (LLM01:2026), F35 (ASI01), F41 (MCP Security Cheat Sheet) |

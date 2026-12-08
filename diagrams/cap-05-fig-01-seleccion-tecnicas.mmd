@@ -1,0 +1,19 @@
+%% Figura 5.1 — Qué técnica probar según el problema observado
+%% Tipo: Decisión — árbol
+flowchart TB
+    Q{"¿Qué problema<br/>observas en<br/>las respuestas?"}
+    R["<b>Razonamiento</b><br/>Errores en problemas<br/>de varios pasos"]
+    E["<b>Estructura</b><br/>Tarea larga, varios<br/>documentos o formato difícil"]
+    H["<b>Herramientas</b><br/>Datos externos, acciones<br/>o salida para un programa"]
+    R1["Few-shot · Chain of Thought<br/>Self-Consistency · Reflection<br/>PAL para cálculos"]
+    E1["XML · JSON<br/>Prompt chaining<br/>Compresión · Meta-prompting"]
+    H1["Tool calling · ReAct<br/>Salidas estructuradas<br/>con esquema"]
+    V["<b>Antes de adoptar</b><br/>Un cambio por experimento<br/>y criterio decidido antes"]
+    Q -->|"razona mal"| R --> R1
+    Q -->|"se pierde o mezcla"| E --> E1
+    Q -->|"no puede actuar<br/>o el formato falla"| H --> H1
+    R1 --> V
+    E1 --> V
+    H1 --> V
+    class Q acento
+    class V salida

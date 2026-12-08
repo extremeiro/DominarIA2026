@@ -9,7 +9,7 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 # Capítulo 21. Ciencia de datos
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,21 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 ---
 
-## 21.1 Introducción
+## 21.1 Exploración y limpieza de datos
 
-## 21.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 21.2 Análisis asistido por IA
 
-## 21.3 Buenas prácticas
+…
 
-💡 …
+## 21.3 Visualización
 
-## 21.4 Errores frecuentes
+…
 
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
+## 21.4 Límites estadísticos de los LLM
 
-## 21.5 Casos reales
-
-🔍 …
+…
 
 ---
 
@@ -70,4 +68,4 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

@@ -1,10 +1,12 @@
 %% Figura 1.1 — Evolución histórica y cambios de paradigma en la IA
 %% Tipo: Proceso — secuencia evolutiva
-flowchart LR
-    A["<b>1 · IA simbólica</b><br/>1950s – 1980s<br/><br/>Reglas explícitas<br/>Sistemas expertos<br/><br/><i>Dartmouth, 1956</i>"]
-    B["<b>2 · Machine Learning</b><br/>1990s – 2000s<br/><br/>Aprender de datos<br/>Rasgos manuales<br/><br/><i>SVM, Random Forest</i>"]
-    C["<b>3 · Deep Learning</b><br/>2010s<br/><br/>Redes profundas<br/>Rasgos aprendidos<br/><br/><i>AlexNet, 2012</i>"]
-    D["<b>4 · Fundacionales</b><br/>2017 – hoy<br/><br/>Transformer +<br/>preentrenamiento<br/><br/><i>Transformer, 2017</i>"]
+flowchart TB
+    A["<b>1 · IA simbólica</b><br/>Impulso desde los 1950<br/><br/>Símbolos y reglas<br/>Sistemas expertos<br/><br/><i>Dartmouth, 1956</i>"]
+    B["<b>2 · Machine Learning</b><br/>Mayor difusión: 1990–2000<br/><br/>Aprender de datos<br/>Rasgos diseñados<br/><br/><i>SVM, Random Forest</i>"]
+    C["<b>3 · Deep Learning</b><br/>Mayor difusión: 2010s<br/><br/>Redes profundas<br/>Rasgos aprendidos<br/><br/><i>AlexNet, 2012</i>"]
+    D["<b>4 · Fundacionales</b><br/>Hitos desde finales de 2010s<br/><br/>Datos amplios<br/>Adaptación a tareas<br/><br/><i>BERT, 2018; GPT-3, 2020</i>"]
+    N["Los enfoques se solapan y pueden combinarse.<br/>Los hitos no indican su fecha de invención."]
     A --> B --> C --> D
+    D -.-> N
     class A,B,C suave
     class D acento

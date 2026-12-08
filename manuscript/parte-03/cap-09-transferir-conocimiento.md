@@ -9,7 +9,7 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 # Capítulo 09. Transferir conocimiento
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,25 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 ---
 
-## 09.1 Introducción
+## 09.1 Memoria
 
-## 09.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 09.2 Estándares
 
-## 09.3 Buenas prácticas
+…
 
-💡 …
+## 09.3 Plantillas
 
-## 09.4 Errores frecuentes
+…
 
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
+## 09.4 Ejemplos
 
-## 09.5 Casos reales
+…
 
-🔍 …
+## 09.5 Conocimiento corporativo
+
+…
 
 ---
 
@@ -70,4 +72,4 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

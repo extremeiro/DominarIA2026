@@ -1,7 +1,7 @@
 # Guía Editorial y Arquitectura del Proyecto
 ## Dominar la Inteligencia Artificial en 2026
 
-> Documento de gobernanza editorial (v1.0)
+> Documento de gobernanza editorial (v1.1; se conserva la ruta histórica v1.0)
 > El índice del libro queda congelado en v1.0. Este documento evoluciona de forma independiente.
 
 ---
@@ -156,7 +156,9 @@ El código y los ficheros de cada laboratorio viven en `/labs/lab-0N` del reposi
 
 # 9. Matriz rutas × capítulos
 
-Las duraciones estimadas por capítulo (ficha 4.1) alimentan esta matriz. **Restricción de coherencia:** la suma de duraciones de cada ruta debe cuadrar con su promesa (20 / 60 / 120 h). La matriz se mantiene en el repositorio como hoja de cálculo y se audita en cada revisión.
+Las duraciones estimadas por capítulo (ficha 4.1) alimentan la tabla versionada `docs/rutas/matriz-rutas.md`. **Restricción de coherencia:** antes de publicar, la suma de capítulos y laboratorios elegidos debe cuadrar con la duración de su ruta (20 / 60 / 120 h), o debe corregirse la estimación. Durante la redacción se muestran los tiempos conocidos y los pendientes por separado; un subtotal incompleto nunca se presenta como duración total auditada. Al actualizar una ficha, se actualiza la matriz. Los tiempos de ficha son estimaciones hasta que se contrasten mediante práctica de lectores.
+
+Nota de versión 1.1 (2026-11-28): se conserva el nombre de archivo normativo para no romper referencias. Esta aclaración registra la matriz como tabla Markdown revisable con Git en lugar de una hoja de cálculo y explicita la prioridad del cierre de la sección 4. No cambia el índice ni da por auditadas rutas incompletas.
 
 | Ruta | Capítulos incluidos (esqueleto inicial) |
 |---|---|
@@ -186,7 +188,7 @@ Antes de marcar un capítulo como `final`:
 
 - [ ] Ficha de apertura completa y duración registrada en la matriz de rutas
 - [ ] Conexión narrativa con capítulo anterior y siguiente
-- [ ] Estructura del roadmap respetada (introducción → fundamentos → buenas prácticas → errores → casos → ejercicios → resumen → referencias)
+- [ ] Apartados temáticos conforme al índice; apertura y cierre en el orden de la sección 4. El roadmap enumera tipos de contenido, no sustituye ese orden.
 - [ ] Todos los prompts con identificador y presentes en el repositorio
 - [ ] Diagramas con fuente en el repositorio y numeración correcta
 - [ ] Ejercicios con solución publicada

@@ -9,7 +9,7 @@ acto: "Organizar"        # Comprender | Trabajar | Organizar | Aplicar | Goberna
 
 # Capítulo 17. Context Engineering aplicado
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,25 @@ acto: "Organizar"        # Comprender | Trabajar | Organizar | Aplicar | Goberna
 
 ---
 
-## 17.1 Introducción
+## 17.1 PDFs y documentos
 
-## 17.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 17.2 Ficheros Office
 
-## 17.3 Buenas prácticas
+…
 
-💡 …
+## 17.3 Código
 
-## 17.4 Errores frecuentes
+…
 
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
+## 17.4 Notas
 
-## 17.5 Casos reales
+…
 
-🔍 …
+## 17.5 Proyectos
+
+…
 
 ---
 
@@ -70,4 +72,4 @@ acto: "Organizar"        # Comprender | Trabajar | Organizar | Aplicar | Goberna
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

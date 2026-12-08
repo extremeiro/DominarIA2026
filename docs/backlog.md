@@ -22,5 +22,7 @@ Estados: `Backlog · Borrador · Revisión técnica · Revisión editorial · Pu
 | B033–B036 | Capítulos 28–31 | 6 | Media | Backlog |
 | B037–B042 | Laboratorios 2–7 | 5/7 | Media | Backlog |
 | B043 | Apéndices A–D | 8 | Baja | Backlog |
-| B044 | Matriz rutas × capítulos (auditada) | 8 | Alta | Backlog |
+| B044 | Matriz rutas × capítulos (registro parcial; auditoría pendiente) | 8 | Alta | Borrador |
 | B045 | Pipeline de publicación validado (4 salidas) | 8 | Alta | Backlog |
+
+Revisión 2026-11-28: capítulos 0–2 corregidos y con soluciones en `exercises/`; conservan el estado de revisión técnica. Esqueletos 3–31 alineados con los apartados del índice. Matriz inicial en `docs/rutas/matriz-rutas.md`, pendiente de completar tiempos y contrastarlos con lectores.

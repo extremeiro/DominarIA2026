@@ -9,7 +9,7 @@ acto: "Comprender"        # Comprender | Trabajar | Organizar | Aplicar | Gobern
 
 # Capítulo XX. TÍTULO
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,7 @@ acto: "Comprender"        # Comprender | Trabajar | Organizar | Aplicar | Gobern
 
 ---
 
-## XX.1 Introducción
-
-## XX.2 Fundamentos
-
-📘 **Concepto** — …
-
-## XX.3 Buenas prácticas
-
-💡 …
-
-## XX.4 Errores frecuentes
-
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
-
-## XX.5 Casos reales
-
-🔍 …
+SECCIONES_DEL_INDICE
 
 ---
 
@@ -70,4 +54,4 @@ acto: "Comprender"        # Comprender | Trabajar | Organizar | Aplicar | Gobern
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

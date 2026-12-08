@@ -9,7 +9,7 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 # Capítulo 26. Adopción de IA en la organización
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,25 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 ---
 
-## 26.1 Introducción
+## 26.1 Estrategia de adopción
 
-## 26.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 26.2 Casos de negocio y ROI
 
-## 26.3 Buenas prácticas
+…
 
-💡 …
+## 26.3 Gestión del cambio
 
-## 26.4 Errores frecuentes
+…
 
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
+## 26.4 Arquitectura empresarial de IA
 
-## 26.5 Casos reales
+…
 
-🔍 …
+## 26.5 Talento y organización
+
+…
 
 ---
 
@@ -70,4 +72,4 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

@@ -9,7 +9,7 @@ acto: "Comprender"        # Comprender | Trabajar | Organizar | Aplicar | Gobern
 
 # Capítulo 03. Mentalidad para trabajar con IA
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,25 @@ acto: "Comprender"        # Comprender | Trabajar | Organizar | Aplicar | Gobern
 
 ---
 
-## 03.1 Introducción
+## 03.1 Consumidor vs creador
 
-## 03.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 03.2 Aprendizaje deliberado
 
-## 03.3 Buenas prácticas
+…
 
-💡 …
+## 03.3 Pensamiento crítico
 
-## 03.4 Errores frecuentes
+…
 
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
+## 03.4 IA como compañero
 
-## 03.5 Casos reales
+…
 
-🔍 …
+## 03.5 IA como acelerador
+
+…
 
 ---
 
@@ -70,4 +72,4 @@ acto: "Comprender"        # Comprender | Trabajar | Organizar | Aplicar | Gobern
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

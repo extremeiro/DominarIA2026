@@ -9,7 +9,7 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 # Capítulo 08. Diseñar el contexto (Context Engineering)
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,25 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 ---
 
-## 08.1 Introducción
+## 08.1 Del prompt al contexto: cambio de paradigma
 
-## 08.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 08.2 Briefing, objetivos y restricciones
 
-## 08.3 Buenas prácticas
+…
 
-💡 …
+## 08.3 Audiencia
 
-## 08.4 Errores frecuentes
+…
 
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
+## 08.4 Archivos y fuentes
 
-## 08.5 Casos reales
+…
 
-🔍 …
+## 08.5 Proyectos y espacios de trabajo
+
+…
 
 ---
 
@@ -70,4 +72,4 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

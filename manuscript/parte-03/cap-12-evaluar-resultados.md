@@ -9,7 +9,7 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 # Capítulo 12. Evaluar resultados
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,21 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 ---
 
-## 12.1 Introducción
+## 12.1 Alucinaciones
 
-## 12.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 12.2 Validación
 
-## 12.3 Buenas prácticas
+…
 
-💡 …
+## 12.3 Fuentes
 
-## 12.4 Errores frecuentes
+…
 
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
+## 12.4 Checklists de verificación
 
-## 12.5 Casos reales
-
-🔍 …
+…
 
 ---
 
@@ -70,4 +68,4 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

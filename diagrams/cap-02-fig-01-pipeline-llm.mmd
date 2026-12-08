@@ -5,7 +5,7 @@ flowchart TB
     TK["<b>Tokenización</b><br/>texto → IDs de token (BPE)"]
     subgraph M ["Modelo"]
         EM["<b>Embeddings</b><br/>IDs → vectores + posición"]
-        TR["<b>Bloques Transformer × N</b><br/>autoatención + feed-forward"]
+        TR["<b>Bloques Transformer × N</b><br/>atención causal + feed-forward"]
         LG["<b>Logits</b><br/>puntuación de cada token"]
     end
     SM["<b>Muestreo</b><br/>temperatura · top-p"]

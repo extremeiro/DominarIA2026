@@ -9,7 +9,7 @@ acto: "Gobernar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 # Capítulo 28. Marcos y cumplimiento
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,21 @@ acto: "Gobernar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 ---
 
-## 28.1 Introducción
+## 28.1 AI Act
 
-## 28.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 28.2 ISO/IEC 42001
 
-## 28.3 Buenas prácticas
+…
 
-💡 …
+## 28.3 NIST AI RMF
 
-## 28.4 Errores frecuentes
+…
 
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
+## 28.4 Políticas corporativas de IA
 
-## 28.5 Casos reales
-
-🔍 …
+…
 
 ---
 
@@ -70,4 +68,4 @@ acto: "Gobernar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

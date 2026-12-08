@@ -9,7 +9,7 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 # Capítulo 22. Investigación
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,21 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 ---
 
-## 22.1 Introducción
+## 22.1 Revisión de literatura
 
-## 22.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 22.2 Síntesis de fuentes
 
-## 22.3 Buenas prácticas
+…
 
-💡 …
+## 22.3 Deep research y agentes de investigación
 
-## 22.4 Errores frecuentes
+…
 
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
+## 22.4 Rigor y citación
 
-## 22.5 Casos reales
-
-🔍 …
+…
 
 ---
 
@@ -70,4 +68,4 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

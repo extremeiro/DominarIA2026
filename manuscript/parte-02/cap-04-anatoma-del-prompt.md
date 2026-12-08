@@ -9,7 +9,7 @@ acto: "Comprender"        # Comprender | Trabajar | Organizar | Aplicar | Gobern
 
 # Capítulo 04. Anatomía del Prompt
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,29 @@ acto: "Comprender"        # Comprender | Trabajar | Organizar | Aplicar | Gobern
 
 ---
 
-## 04.1 Introducción
+## 04.1 Rol e identidad
 
-## 04.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 04.2 Instrucción y tarea
 
-## 04.3 Buenas prácticas
+…
 
-💡 …
+## 04.3 Contexto y datos
 
-## 04.4 Errores frecuentes
+…
 
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
+## 04.4 Formato de salida
 
-## 04.5 Casos reales
+…
 
-🔍 …
+## 04.5 Restricciones
+
+…
+
+## 04.6 Criterios de éxito
+
+…
 
 ---
 
@@ -70,4 +76,4 @@ acto: "Comprender"        # Comprender | Trabajar | Organizar | Aplicar | Gobern
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

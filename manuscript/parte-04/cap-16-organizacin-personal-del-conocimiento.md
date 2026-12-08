@@ -9,7 +9,7 @@ acto: "Organizar"        # Comprender | Trabajar | Organizar | Aplicar | Goberna
 
 # Capítulo 16. Organización personal del conocimiento
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,21 @@ acto: "Organizar"        # Comprender | Trabajar | Organizar | Aplicar | Goberna
 
 ---
 
-## 16.1 Introducción
+## 16.1 Principios: texto plano, versionado, portabilidad
 
-## 16.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 16.2 Stack de ejemplo: Markdown, Obsidian, Git y GitHub
 
-## 16.3 Buenas prácticas
+…
 
-💡 …
+## 16.3 Plantillas y documentación personal
 
-## 16.4 Errores frecuentes
+…
 
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
+## 16.4 PKM aplicado al trabajo con IA
 
-## 16.5 Casos reales
-
-🔍 …
+…
 
 ---
 
@@ -70,4 +68,4 @@ acto: "Organizar"        # Comprender | Trabajar | Organizar | Aplicar | Goberna
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

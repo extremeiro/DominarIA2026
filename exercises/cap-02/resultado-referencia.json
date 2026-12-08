@@ -1,0 +1,88 @@
+{
+  "tiktoken": "0.12.0",
+  "encoding": "cl100k_base",
+  "terminos": [
+    {
+      "texto": "anticonstitucionalmente",
+      "ids": [
+        519,
+        1965,
+        3781,
+        1791,
+        4001,
+        12826
+      ],
+      "numero_tokens": 6,
+      "bytes_por_token_hex": [
+        "616e74",
+        "69636f6e",
+        "73746974",
+        "7563",
+        "696f6e616c",
+        "6d656e7465"
+      ],
+      "reconstruccion": "anticonstitucionalmente"
+    },
+    {
+      "texto": "ciberseguridad",
+      "ids": [
+        66,
+        8799,
+        14949,
+        46198
+      ],
+      "numero_tokens": 4,
+      "bytes_por_token_hex": [
+        "63",
+        "69626572",
+        "736567",
+        "757269646164"
+      ],
+      "reconstruccion": "ciberseguridad"
+    },
+    {
+      "texto": "1984",
+      "ids": [
+        3753,
+        19
+      ],
+      "numero_tokens": 2,
+      "bytes_por_token_hex": [
+        "313938",
+        "34"
+      ],
+      "reconstruccion": "1984"
+    },
+    {
+      "texto": "código",
+      "ids": [
+        66,
+        33843
+      ],
+      "numero_tokens": 2,
+      "bytes_por_token_hex": [
+        "63",
+        "c3b36469676f"
+      ],
+      "reconstruccion": "código"
+    },
+    {
+      "texto": "ferrocarril",
+      "ids": [
+        809,
+        28787,
+        1138,
+        321
+      ],
+      "numero_tokens": 4,
+      "bytes_por_token_hex": [
+        "666572",
+        "726f63",
+        "617272",
+        "696c"
+      ],
+      "reconstruccion": "ferrocarril"
+    }
+  ],
+  "letras_r_en_ferrocarril": 4
+}

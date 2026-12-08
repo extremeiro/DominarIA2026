@@ -9,7 +9,7 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 # Capítulo 10. Colaborar con la IA
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,25 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 ---
 
-## 10.1 Introducción
+## 10.1 Prompting iterativo
 
-## 10.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 10.2 Debate
 
-## 10.3 Buenas prácticas
+…
 
-💡 …
+## 10.3 Revisión crítica
 
-## 10.4 Errores frecuentes
+…
 
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
+## 10.4 Preguntas previas
 
-## 10.5 Casos reales
+…
 
-🔍 …
+## 10.5 Autoevaluación
+
+…
 
 ---
 
@@ -70,4 +72,4 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

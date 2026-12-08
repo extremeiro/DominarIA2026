@@ -9,7 +9,7 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 # Capítulo 06. Reducir el ruido
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,21 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 ---
 
-## 06.1 Introducción
+## 06.1 Selección de fuentes
 
-## 06.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 06.2 Newsletters y comunidades
 
-## 06.3 Buenas prácticas
+…
 
-💡 …
+## 06.3 Documentación oficial
 
-## 06.4 Errores frecuentes
+…
 
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
+## 06.4 Aprendizaje basado en proyectos
 
-## 06.5 Casos reales
-
-🔍 …
+…
 
 ---
 
@@ -70,4 +68,4 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

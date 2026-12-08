@@ -9,7 +9,7 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 # Capítulo 23. Educación y formación
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,21 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 ---
 
-## 23.1 Introducción
+## 23.1 Diseño de itinerarios de aprendizaje
 
-## 23.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 23.2 Tutores personalizados
 
-## 23.3 Buenas prácticas
+…
 
-💡 …
+## 23.3 Generación de material didáctico
 
-## 23.4 Errores frecuentes
+…
 
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
+## 23.4 Evaluación
 
-## 23.5 Casos reales
-
-🔍 …
+…
 
 ---
 
@@ -70,4 +68,4 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

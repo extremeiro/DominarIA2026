@@ -7,7 +7,7 @@ Plataforma editorial tratada como producto software. **Arquitectura congelada (v
 | Documento | Define |
 |---|---|
 | [`docs/indice/`](docs/indice/) — Índice v1.0 (congelado) | **Qué** se escribe |
-| [`docs/style-guide/`](docs/style-guide/) — Guía Editorial v1.0 | **Cómo** se escribe |
+| [`docs/style-guide/`](docs/style-guide/) — Guía Editorial v1.1 | **Cómo** se escribe |
 | [`PROJECT_CHARTER.md`](PROJECT_CHARTER.md) | **Cuándo y con qué proceso** |
 
 ## Cuatro flujos de trabajo
@@ -46,6 +46,8 @@ docs/        índice, guía editorial, arquitectura, backlog, convenciones
 manuscript/  prólogo, parte-00…parte-10, apéndices (fuente única Markdown)
 prompts/     biblioteca P-XX-NNN por capítulo        diagrams/  diagramas como código + 6 plantillas
 labs/        recursos de los 7 laboratorios          templates/ capítulo, laboratorio, prompt
+exercises/   ejercicios reproducibles y soluciones de los capítulos redactados
+exercises/   ejercicios reproducibles y soluciones de los capítulos redactados
 tools/       herramientas del proyecto (Python)      scripts/   wrappers
 exports/     salidas generadas                       website/   portal MkDocs (generado)
 ```
@@ -54,6 +56,18 @@ exports/     salidas generadas                       website/   portal MkDocs (g
 1. Resolver `LICENSE` (propuesta dual dentro del fichero).
 2. `git config user.email` con tu correo real.
 3. Activar GitHub Pages con origen "GitHub Actions".
+
+## Práctica y rutas
+
+Las soluciones de los capítulos 0–2 están en `exercises/cap-00/`, `exercises/cap-01/` y `exercises/cap-02/`. El ejercicio numérico se ejecuta con `python exercises/cap-01/calculo_verificado.py`; la guía del Capítulo 2 incluye instalación aislada y una medición de tokens de referencia para trabajar sin Python.
+
+La matriz `docs/rutas/matriz-rutas.md` registra las duraciones disponibles. Los objetivos de 20, 60 y 120 horas siguen pendientes de auditoría completa.
+
+## Práctica y rutas
+
+Las soluciones de los capítulos 0–2 están en `exercises/cap-00/`, `exercises/cap-01/` y `exercises/cap-02/`. El ejercicio numérico se ejecuta con `python exercises/cap-01/calculo_verificado.py`; la guía del Capítulo 2 incluye instalación aislada y una medición de tokens de referencia para trabajar sin Python.
+
+La matriz `docs/rutas/matriz-rutas.md` registra las duraciones disponibles. Los objetivos de 20, 60 y 120 horas siguen pendientes de auditoría completa.
 
 ## Sprints (Fase 2)
 - **Sprint 1:** Prólogo · Cap. 0 · Cap. 1

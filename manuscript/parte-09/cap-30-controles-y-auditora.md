@@ -9,7 +9,7 @@ acto: "Gobernar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 # Capítulo 30. Controles y auditoría
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,21 @@ acto: "Gobernar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 ---
 
-## 30.1 Introducción
+## 30.1 DLP aplicado a herramientas de IA
 
-## 30.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 30.2 Microsoft Purview para gobernanza de IA
 
-## 30.3 Buenas prácticas
+…
 
-💡 …
+## 30.3 Auditoría y trazabilidad
 
-## 30.4 Errores frecuentes
+…
 
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
+## 30.4 Comités y responsables de IA
 
-## 30.5 Casos reales
-
-🔍 …
+…
 
 ---
 
@@ -70,4 +68,4 @@ acto: "Gobernar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

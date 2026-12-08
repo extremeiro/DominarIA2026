@@ -9,7 +9,7 @@ acto: "Organizar"        # Comprender | Trabajar | Organizar | Aplicar | Goberna
 
 # Capítulo 18. Biblioteca personal de prompts
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,17 @@ acto: "Organizar"        # Comprender | Trabajar | Organizar | Aplicar | Goberna
 
 ---
 
-## 18.1 Introducción
+## 18.1 Versionado
 
-## 18.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 18.2 Clasificación
 
-## 18.3 Buenas prácticas
+…
 
-💡 …
+## 18.3 Reutilización y mantenimiento
 
-## 18.4 Errores frecuentes
-
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
-
-## 18.5 Casos reales
-
-🔍 …
+…
 
 ---
 
@@ -70,4 +64,4 @@ acto: "Organizar"        # Comprender | Trabajar | Organizar | Aplicar | Goberna
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

@@ -9,7 +9,7 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 # Capítulo 14. Trabajar con agentes
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,25 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 ---
 
-## 14.1 Introducción
+## 14.1 Qué es un agente y qué no lo es
 
-## 14.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 14.2 Arquitecturas: bucle de razonamiento, herramientas, memoria
 
-## 14.3 Buenas prácticas
+…
 
-💡 …
+## 14.3 Agentes en productos comerciales
 
-## 14.4 Errores frecuentes
+…
 
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
+## 14.4 Supervisión humana y límites de autonomía
 
-## 14.5 Casos reales
+…
 
-🔍 …
+## 14.5 Casos prácticos
+
+…
 
 ---
 
@@ -70,4 +72,4 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

@@ -9,7 +9,7 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 # Capítulo 11. Delegar trabajo
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,17 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 ---
 
-## 11.1 Introducción
+## 11.1 Qué delegar
 
-## 11.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 11.2 Qué no delegar
 
-## 11.3 Buenas prácticas
+…
 
-💡 …
+## 11.3 Riesgos de la delegación
 
-## 11.4 Errores frecuentes
-
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
-
-## 11.5 Casos reales
-
-🔍 …
+…
 
 ---
 
@@ -70,4 +64,4 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

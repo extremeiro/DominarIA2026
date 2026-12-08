@@ -9,7 +9,7 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 # Capítulo 19. Productividad
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,21 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 ---
 
-## 19.1 Introducción
+## 19.1 Gestión de información y conocimiento
 
-## 19.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 19.2 Redacción y comunicación
 
-## 19.3 Buenas prácticas
+…
 
-💡 …
+## 19.3 Reuniones y actas
 
-## 19.4 Errores frecuentes
+…
 
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
+## 19.4 Análisis de datos ofimático
 
-## 19.5 Casos reales
-
-🔍 …
+…
 
 ---
 
@@ -70,4 +68,4 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

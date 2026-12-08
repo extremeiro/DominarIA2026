@@ -4,6 +4,11 @@ Formato basado en Keep a Changelog. Versionado descrito en `PROJECT_CHARTER.md` 
 
 ## [No publicado]
 ### Añadido
+- Registro de fuentes `docs/fuentes/registro-fuentes.md` (F01–F51) con niveles de confianza A1–C, regla de validación y estado de verificación (2026-12-08).
+- Capítulos 0–2 v1.2 actualizados con el registro de fuentes (2026-12-08): convención de fuentes y formación complementaria (cap. 0); NIST AI 600-1 y principios de IA responsable (cap. 1); ingeniería de contexto, inyección de prompts en herramientas y MCP, flujos frente a agentes y controles OWASP/Microsoft para agentes (cap. 2).
+- Exportaciones locales PDF y DOCX actualizadas con las correcciones del manuscrito (2026-11-28); PDF con índice enlazado y paginación. La obra conserva su estado de desarrollo.
+- Soluciones y rúbricas para los capítulos 0–2 en `exercises/`, cálculo decimal reproducible y medición real de tokens con tiktoken 0.12.0 y `cl100k_base` (2026-11-28).
+- Matriz inicial `docs/rutas/matriz-rutas.md`: tiempos conocidos, pertenencia a rutas y duraciones pendientes, sin presentar subtotales como totales auditados.
 - Diagramas en todas las salidas: `tools/diagrams.py` renderiza los `.mmd` a PNG (mermaid-cli) para DOCX/EPUB/HTML/PDF y el hook `tools/mkdocs_hooks.py` los dibuja en el portal; el pie de figura sale de la cabecera `%% Figura X.Y — Título`.
 - PDF: iconografía editorial con fuente Symbola (`tools/pandoc/iconos-pdf.lua`) y ajuste de línea en bloques de código y prompts (`tools/pandoc/pdf-header.tex`).
 - Acción compuesta `.github/actions/entorno-build` (Pandoc, Tectonic, mermaid-cli, fuentes) compartida por `build` y `publish`.
@@ -24,5 +29,10 @@ Formato basado en Keep a Changelog. Versionado descrito en `PROJECT_CHARTER.md` 
 - El Capítulo 0 diferencia los recursos disponibles de los objetivos del companion para la edición 1.0.
 
 ### Corregido
+- Revisión de contenido (2026-11-28): ejemplo de soporte identificado como hipotético y retirada de la mejora del 65 % sin fuente; matices sobre entrenamiento, clasificación de modelos, tokens, embeddings, RAG, atención causal, estado conversacional y MCP. Prompts sincronizados con el manuscrito.
+- Capítulo 0: inicio sin Git, instrucciones de clonación, soluciones y carácter provisional de las duraciones. Transiciones de los capítulos 0–2 visibles en el texto.
+- Capítulos 3–31 y generador alineados con las secciones del índice v1.0. El índice permanece sin cambios; la guía aclara que sus apartados temáticos y el cierre de la sección 4 prevalecen sobre la lista genérica del roadmap.
+- Guía editorial v1.1: matriz de rutas como tabla Markdown versionada, en lugar de hoja de cálculo, y prioridad del cierre de la sección 4; aclaración documentada en la sección 9, conservando el nombre del archivo normativo.
+- Charter: recuento explícito de 32 capítulos (0–31), Parte 0 y Partes I–X.
 - CI: el instalador de Tectonic dejaba el binario fuera del `PATH`.
 - Caps. 1–2: correcciones de revisión técnica (MCP Streamable HTTP y gobernanza, tokenizadores, Tiktoken, referencias cruzadas y documentación oficial).

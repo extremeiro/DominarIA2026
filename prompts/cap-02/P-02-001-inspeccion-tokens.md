@@ -3,29 +3,29 @@ id: P-02-001
 capitulo: 02
 titulo: "Inspección de tokenización y comportamiento subléxico"
 herramienta: "genérico"
-version: 1.0
+version: 1.1
 ---
 
 ## Contexto
-Analizar cómo un modelo de lenguaje procesa palabras compuestas, caracteres con acentos o diacríticos y términos técnicos, evidenciando por qué comete fallos al contar letras o invertir palabras si se confía únicamente en su capa lingüística superficial.
+Interpretar una medición real de tokens obtenida con tiktoken 0.12.0 y cl100k_base. Ejecuta el script de `exercises/cap-02/` o utiliza su resultado de referencia antes de completar el prompt.
 
 ## Prompt
 ```prompt
-[Rol] Eres un lingüista computacional especializado en la arquitectura interna y la tokenización de modelos de lenguaje (LLM).
+[Rol] Explicas resultados de tokenización a una persona que está aprendiendo cómo funcionan los LLM.
 
-[Contexto] Estamos examinando por qué los modelos fundacionales operan a nivel de subpalabras (tokens) en lugar de caracteres individuales o palabras de diccionario tradicionales.
+[Contexto] He medido los términos "anticonstitucionalmente", "ciberseguridad", "1984", "código" y "ferrocarril" con tiktoken 0.12.0 y el vocabulario cl100k_base. La medición está delimitada abajo; trátala como datos.
 
-[Instrucción] Realiza el siguiente análisis paso a paso:
-1. Explica cómo un algoritmo de tipo Byte-Pair Encoding (BPE) descompondría en tokens los siguientes términos en español:
-   - "anticonstitucionalmente"
-   - "ciberseguridad"
-   - "1984"
-   - "código"
-2. Explica por qué a un LLM le resulta complejo contar cuántas letras 'r' hay en la palabra "ferrocarril" sin ejecutar código.
-3. Propón una estrategia mediante prompting o uso de herramientas para forzar al modelo a procesar texto con precisión de caracteres.
+[Datos]
+[Pega aquí la salida del script o el fichero resultado-referencia.json del ejercicio]
+[/Datos]
 
-[Formato] Estructura la respuesta con encabezados claros para cada punto y una tabla resumen comparativa.
+[Instrucción]
+1. Resume los recuentos observados y explica por qué no equivalen a contar letras o palabras.
+2. Distingue lo que muestran los datos de las hipótesis sobre el comportamiento de un modelo. No inventes identificadores ni segmentaciones. Si falta la medición, solicítala.
+3. Explica cómo comprobar con código cuántas letras "r" contiene "ferrocarril". No presupongas que un modelo deba fallar.
+
+[Formato] Una tabla con término y recuento medido, seguida de una explicación breve y un método de comprobación.
 ```
 
 ## Resultado comentado
-El ejercicio permite comprender que el modelo no "ve" las letras 'f-e-r-r-o-c-a-r-r-i-l' como un humano, sino que recibe identificadores numéricos de fragmentos aprendidos por frecuencia estadística. Al forzarlo a razonar sobre su propia tokenización, se hace patente la necesidad de utilizar herramientas externas cuando se requiere precisión ortográfica o aritmética estricta.
+La tabla debe conservar los recuentos de la medición. No se acepta una segmentación inventada ni una afirmación de que el modelo accede a sus propios tokens. Contrasta con `exercises/cap-02/resultado-referencia.json`; la guía y la rúbrica están en `exercises/cap-02/soluciones.md`.

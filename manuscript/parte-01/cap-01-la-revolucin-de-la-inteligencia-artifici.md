@@ -3,37 +3,37 @@ capitulo: 01
 titulo: "La revolución de la Inteligencia Artificial"
 parte: "Parte I. Comprender la IA"
 estado: revision-tecnica # borrador | revision-tecnica | revision-editorial | publicado
-version: 1.0
+version: 1.2
 acto: "Comprender"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 ---
 
 # Capítulo 01. La revolución de la Inteligencia Artificial
 
-<!-- Conexión narrativa: con la ruta de lectura elegida y el entorno companion preparado en el Capítulo 0, este capítulo aborda los cimientos conceptuales: qué es realmente la Inteligencia Artificial en 2026, cómo hemos llegado a este punto de inflexión y por qué la IA generativa representa un cambio de paradigma. -->
+En el Capítulo 0 has elegido una ruta de lectura y localizado los recursos de práctica. Ahora situarás la IA generativa dentro de la evolución de la inteligencia artificial y aprenderás a decidir en qué tareas puede resultar útil.
 
 ## Ficha del capítulo
 
 | Campo | Contenido |
 |---|---|
-| 🎯 Objetivos | 1. Diferenciar las etapas evolutivas de la IA (simbólica, aprendizaje automático clásico, aprendizaje profundo y modelos fundacionales). 2. Comprender el cambio de paradigma de la IA generativa frente a los sistemas predictivos y discriminativos. 3. Identificar los componentes y capacidades esenciales de los modelos fundacionales. 4. Reconocer los principales casos de uso de alto impacto profesional y empresarial. 5. Asimilar las limitaciones intrínsecas (alucinación, ventana de contexto, coste y sesgo) para diseñar con pensamiento crítico. |
+| 🎯 Objetivos | 1. Diferenciar reglas, aprendizaje automático, aprendizaje profundo y modelos fundacionales. 2. Distinguir generación, clasificación y predicción mediante ejemplos. 3. Identificar las etapas habituales de entrenamiento de un LLM conversacional. 4. Clasificar tareas según convenga usar automatización clásica, IA generativa o una combinación. 5. Evaluar limitaciones de exactitud, contexto, coste y sesgo. |
 | ⏱ Duración estimada | 1,0 h lectura + 0,5 h práctica y reflexión |
 | 📊 Nivel | Básico / Fundamentos |
 | 📋 Requisitos previos | Capítulo 00 (Cómo sacar el máximo partido a esta guía) |
 | 🧭 Competencias desarrolladas | Comprender la IA: situar el marco conceptual histórico, diferenciar tipos de modelos y evaluar viabilidad y límites de las soluciones |
-| 🛠 Herramientas utilizadas | Asistente conversacional de última generación (ChatGPT, Claude, Gemini o modelo local mediante Ollama) |
-| 📦 Recursos descargables | `prompts/cap-01/P-01-001-evaluacion-caso-uso.md` · `diagrams/cap-01-fig-01-evolucion-ia.mmd` |
+| 🛠 Herramientas utilizadas | Un asistente conversacional; calculadora o Python 3.11 o posterior para comprobar el ejercicio numérico. Registra el modelo y la fecha de la prueba. |
+| 📦 Recursos descargables | `prompts/cap-01/P-01-001-evaluacion-caso-uso.md` · `diagrams/cap-01-fig-01-evolucion-ia.mmd` · [Soluciones](../../exercises/cap-01/soluciones.md) |
 
 ---
 
 ## 01.1 Evolución de la IA
 
-La inteligencia artificial moderna no surgió de forma repentina con los asistentes de chat actuales. Es el resultado de más de siete décadas de evolución que pueden ordenarse en cuatro etapas según cómo se construyen los sistemas: reglas explícitas, aprendizaje estadístico, aprendizaje profundo y modelos fundacionales.
+La inteligencia artificial moderna no surgió de forma repentina con los asistentes de chat actuales. Puedes orientarte en su historia mediante cuatro enfoques: reglas explícitas, aprendizaje estadístico, aprendizaje profundo y modelos fundacionales. Sus periodos de mayor difusión se solapan; los enfoques anteriores siguen utilizándose y pueden combinarse.
 
-Durante la primera etapa (décadas de 1950 a 1980), conocida como **IA simbólica** o sistemas expertos, los programadores intentaban codificar el conocimiento humano mediante árboles de reglas condicionales directas (`si ocurre A y B, ejecuta C`). Aunque este enfoque resolvió problemas de deducción formal y cálculo matemático estricto, fracasó al enfrentarse a la ambigüedad, la percepción del mundo real y el procesamiento del lenguaje natural.
+La **IA simbólica**, impulsada desde la década de 1950, representa conocimiento mediante símbolos, reglas y relaciones lógicas. Los sistemas expertos son una de sus aplicaciones: combinan una base de conocimiento con mecanismos de inferencia. Estos métodos resultan útiles en dominios con reglas explícitas, pero encuentran dificultades al representar la ambigüedad y la variabilidad del mundo real.
 
-La segunda etapa (décadas de 1990 y 2000) introdujo el **Machine Learning** clásico. En lugar de escribir reglas a mano, los desarrolladores diseñaban algoritmos capaces de inferir relaciones a partir de datos estructurados. Sin embargo, requería una costosa ingeniería manual de características (*feature engineering*): el ser humano debía decidir qué variables eran relevantes antes de entrenar el modelo.
+El **aprendizaje automático** (*machine learning*) tiene raíces anteriores, pero amplió su adopción durante las décadas de 1990 y 2000. Permite aprender relaciones a partir de datos. Muchos sistemas clásicos requieren ingeniería de características (*feature engineering*): seleccionar o construir variables útiles antes de entrenar el modelo.
 
-La tercera etapa, iniciada en la década de 2010 con el **Deep Learning** (aprendizaje profundo) y consolidada a partir de 2017 con la introducción de la arquitectura *Transformer*, transformó radicalmente el campo. Las redes neuronales profundas aprendieron a extraer representaciones jerárquicas directas de grandes volúmenes de texto, imágenes y audio sin intervención manual en la selección de rasgos.
+El **aprendizaje profundo** (*deep learning*), con antecedentes de varias décadas, ganó especial relevancia en la década de 2010. Sus redes aprenden representaciones a partir de texto, imágenes o audio, reduciendo la necesidad de diseñar manualmente cada característica. La arquitectura *Transformer*, presentada en 2017, se convirtió en una base importante para numerosos modelos de lenguaje posteriores.
 
 **Figura 1.1** ilustra esta trayectoria histórica y el salto conceptual hacia los modelos fundacionales. Este diagrama muestra la transición progresiva desde la programación manual de reglas hasta los sistemas basados en preentrenamiento a gran escala.
 
@@ -43,30 +43,30 @@ En 2026 nos encontramos plenamente instalados en la era de los modelos fundacion
 
 ## 01.2 IA generativa
 
-Hasta hace pocos años, la mayor parte de las aplicaciones de inteligencia artificial eran estrictamente **discriminativas** o predictivas. Su objetivo consistía en clasificar una entrada existente o estimar una variable numérica: determinar si un correo era spam, clasificar una radiografía médica o predecir el tráfico de una ruta.
+Muchas aplicaciones conocidas de IA son **discriminativas** o predictivas: clasifican una entrada o estiman una variable, como detectar spam o predecir el tráfico. Los modelos generativos también tienen una larga historia; lo que ha cambiado es su capacidad y su accesibilidad para producir contenido en numerosas tareas.
 
 La **IA generativa** representa una ruptura cualitativa con ese modelo. No se limita a asignar etiquetas a datos preexistentes; genera nuevos artefactos de contenido (texto, código de programación, imágenes, audio y estructuras de datos) a partir de descripciones en lenguaje natural.
 
-En el caso de los modelos de lenguaje de gran tamaño (*Large Language Models* o LLM), esta capacidad se fundamenta en el **modelado autorregresivo**: el modelo calcula la distribución de probabilidad del siguiente fragmento de información (*token*) en función de la secuencia de texto precedente.
+Muchos modelos de lenguaje de gran tamaño (*Large Language Models* o LLM) utilizados para generar texto emplean **modelado autorregresivo**: calculan la distribución de probabilidad del siguiente fragmento de información (*token*) a partir de la secuencia precedente. Esta explicación se refiere a esos modelos; existen otros objetivos y arquitecturas de modelado del lenguaje.
 
-📘 **Concepto — Modelado autorregresivo y muestreo probabilístico.** Un modelo de lenguaje generativo no consulta una base de datos relacional para "recuperar" una respuesta pregrabada ni posee consciencia conceptual de los hechos. Su funcionamiento se basa en calcular qué token estadísticamente plausible debe continuar a la secuencia de entrada, ajustando su selección mediante parámetros de muestreo como la temperatura.
+📘 **Concepto — Modelado autorregresivo y muestreo probabilístico.** En un LLM autorregresivo, generar una respuesta consiste en seleccionar tokens sucesivos según las distribuciones calculadas por el modelo. Algunos sistemas permiten ajustar el muestreo mediante la temperatura. El asistente que lo integra puede consultar bases de datos o ejecutar herramientas, pero esas operaciones corresponden a componentes adicionales.
 
 Comprender esta naturaleza probabilística es el primer principio de un arquitecto de soluciones: la IA generativa es un motor de transformación semántica y razonamiento aproximado, no una fuente determinista de verdad absoluta. Cuando necesitas exactitud matemática o transaccional, la IA debe coordinar herramientas externas en lugar de calcular mentalmente el resultado.
 
 ## 01.3 Modelos fundacionales
 
-El término **modelo fundacional**, formalizado por el Center for Research on Foundation Models de la Universidad de Stanford en 2021, define a aquellos modelos entrenados sobre volúmenes masivos de datos a escala de internet que pueden adaptarse con mínimo esfuerzo a una amplia variedad de tareas posteriores.
+El término **modelo fundacional**, propuesto por el Center for Research on Foundation Models de Stanford en 2021, designa modelos entrenados con datos amplios a gran escala que pueden adaptarse a numerosas tareas posteriores (Bommasani et al., 2021). La definición abarca modelos de lenguaje y de otras modalidades; no exige que todos sigan el mismo procedimiento de entrenamiento.
 
-El desarrollo de cualquier modelo fundacional moderno comprende dos etapas claramente diferenciadas:
+Para entender muchos LLM conversacionales, resulta útil distinguir dos etapas habituales:
 
-1. **Preentrenamiento no supervisado (o auto-supervisado):** El modelo procesa billones de tokens de texto y código con el objetivo único de predecir la palabra siguiente. Durante esta fase computacionalmente costosa, la red adquiere conocimiento implícito del mundo, dominio gramatical, nociones lógicas y capacidad de abstracción.
-2. **Post-entrenamiento y alineamiento:** El modelo base se ajusta mediante instrucción supervisada (*Supervised Fine-Tuning* o SFT) y técnicas de optimización por preferencias humanas (como RLHF o DPO). Esta fase transforma un generador probabilístico bruto en un asistente útil, seguro y capaz de seguir instrucciones complejas.
+1. **Preentrenamiento autosupervisado:** En un LLM autorregresivo, el objetivo habitual es predecir el siguiente token. Otros modelos utilizan objetivos diferentes: BERT, por ejemplo, reconstruye tokens enmascarados. El entrenamiento aprende regularidades y representaciones; no garantiza que cada hecho aprendido sea correcto o esté actualizado.
+2. **Postentrenamiento y alineamiento:** Un modelo base puede ajustarse mediante ejemplos de instrucciones (*Supervised Fine-Tuning* o SFT) y métodos de preferencias, como RLHF o DPO. Las combinaciones varían según el modelo. Buscan mejorar su utilidad y comportamiento, sin garantizar seguridad ni exactitud absolutas.
 
-En el panorama actual coexisten diversas familias arquitectónicas:
+Al seleccionar un modelo, distingue tres dimensiones que pueden coincidir en un mismo sistema:
 
-- **Modelos de frontera:** Sistemas masivos de propósito general operados por grandes laboratorios tecnológicos (disponibles mediante interfaces web o interfaces de programación API).
-- **Modelos abiertos y locales:** Arquitecturas de pesos abiertos (como las familias Llama, Mistral o Gemma) que permiten ejecución privada en infraestructura propia o en equipos de desarrollo locales mediante entornos como Ollama.
-- **Modelos de razonamiento (*reasoning models*):** Sistemas diseñados para generar cadenas internas de pensamiento previo a emitir la respuesta final, optimizados para resolución de problemas matemáticos, lógica formal y depuración de código complejo.
+- **Capacidad:** «De frontera» describe modelos situados entre los más capaces según determinadas evaluaciones y en una fecha concreta.
+- **Distribución y despliegue:** Los pesos abiertos pueden permitir ejecución propia, sujeta a licencia y recursos disponibles. También pueden servirse desde infraestructura de terceros; «abierto» y «local» no son sinónimos.
+- **Especialización en razonamiento:** Algunos modelos están entrenados para dedicar más cómputo a resolver problemas antes de responder. Su proceso interno no equivale necesariamente a una explicación verificable para el usuario.
 
 💡 **Consejo — Criterio de selección de modelos.** Un error recurrente en diseño de sistemas consiste en utilizar siempre el modelo más potente y costoso para cualquier tarea. Un arquitecto eficaz calibra cuatro variables: latencia requerida, coste por millón de tokens, requisitos de soberanía y privacidad de datos, y capacidad cognitiva necesaria para la tarea. Para tareas sencillas de clasificación o extracción de entidades, los modelos pequeños y eficientes ofrecen mayor velocidad y menor coste operativo.
 
@@ -80,7 +80,7 @@ El valor profesional de la inteligencia artificial generativa radica en su capac
 4. **Razonamiento asistido y exploración:** Análisis de escenarios hipotéticos, identificación de riesgos ocultos en propuestas y contraste dialéctico de decisiones arquitectónicas.
 5. **Automatización de procesos mediante agentes:** Sistemas capaces de interpretar objetivos de alto nivel, planificar pasos intermedios, consultar herramientas y APIs externas y ejecutar tareas de extremo a extremo.
 
-Para determinar si un proceso debe incorporar IA generativa, el prompt normativo `P-01-001` disponible en el companion permite analizar la idoneidad arquitectónica de cualquier iniciativa:
+El prompt `P-01-001` del companion ayuda a organizar una primera evaluación. Aporta datos ficticios o autorizados y contrasta la recomendación con requisitos y pruebas; el modelo no puede certificar por sí solo la viabilidad de una iniciativa:
 
 ```prompt
 [Rol] Eres un arquitecto de soluciones de Inteligencia Artificial especializado en evaluar la viabilidad técnica y operativa de proyectos.
@@ -91,7 +91,8 @@ Para determinar si un proceso debe incorporar IA generativa, el prompt normativo
 1. Necesidad de procesamiento cognitivo vs. determinista.
 2. Tolerancia al error y probabilidad de alucinación.
 3. Disponibilidad y privacidad de datos.
-4. Veredicto arquitectónico (Descartar / Automatización clásica / IA Generativa / Híbrido RAG + herramientas).
+4. Veredicto arquitectónico (Descartar / Automatización clásica / IA Generativa / Híbrido con fuentes y/o herramientas).
+Distingue hechos, supuestos y datos que faltan. No inventes tasas de error ni ahorros: propón cómo medirlos.
 
 Caso a evaluar:
 """
@@ -101,17 +102,22 @@ Caso a evaluar:
 [Formato] Responde en una tabla con los cuatro criterios, seguida de un párrafo de recomendación operativa y pasos iniciales.
 ```
 
-🔍 **Caso real — Triaje asistido de soporte técnico e incidentes.** Una compañía de servicios tecnológicos recibía diariamente cientos de peticiones no clasificadas por correo electrónico. Al implementar un flujo asistido por un modelo de lenguaje que categoriza la criticidad, extrae los identificadores de cliente y genera un borrador de respuesta para validación humana, el tiempo medio de primera respuesta se redujo un 65 %, manteniendo el control final bajo supervisión de los analistas.
+**Ejemplo hipotético — Triaje asistido de soporte técnico.** Un equipo recibe peticiones por correo y prueba un flujo que propone una categoría, extrae identificadores y prepara una respuesta para revisión humana. Antes de adoptarlo, compara una muestra etiquetada con el proceso habitual: precisión de clasificación, errores en casos urgentes, tiempo de revisión y tiempo de primera respuesta. Este escenario ilustra un diseño posible; no acredita una mejora medida.
+
+**Cómo evaluar el prompt.** Para este escenario, una recomendación razonada separaría la clasificación asistida del envío de respuestas, mantendría revisión humana y propondría medir errores y tiempos. Una respuesta que promete ahorro sin datos o aprueba acciones automáticamente no supera esos criterios. En `exercises/cap-01/soluciones.md` encontrarás ejemplos y una rúbrica.
 
 ## 01.5 Limitaciones
 
 Diseñar soluciones fiables exige conocer con igual precisión lo que la tecnología puede hacer y aquello en lo que falla de forma sistemática. La IA generativa presenta limitaciones estructurales que ningún prompt puede eliminar por completo:
 
 - **Alucinaciones factuales:** Al ser modelos de plausibilidad lingüística, los LLMs pueden inventar referencias, comandos inexistentes o datos cuantitativos falsos con absoluta elocuencia y coherencia gramatical.
-- **Ventana de contexto finita y degradación de atención:** Aunque las ventanas de contexto han crecido significativamente, los modelos sufren el fenómeno de *Lost in the Middle* (pérdida de información ubicada en la mitad de documentos muy largos) y aumentan su coste y latencia de forma lineal o cuadrática según la longitud de entrada.
+- **Ventana de contexto finita:** Que un documento quepa no garantiza que el modelo use todos sus detalles. Liu et al. (2024) observaron sensibilidad a la posición de la información en las tareas y modelos estudiados (*Lost in the Middle*). Debes medir este efecto en tu caso; coste y latencia también dependen de la arquitectura, la caché y el servicio.
 - **Falta de razonamiento determinista estricto:** Los modelos de lenguaje cometen errores en operaciones aritméticas directas o comprobaciones lógicas rigurosas si se les exige resolverlas puramente mediante generación textual sin invocar un intérprete de código o una calculadora.
-- **Desactualización temporal y ausencia de acceso a datos privados:** Salvo que se integren arquitecturas de recuperación aumentada por generación (*Retrieval-Augmented Generation* o RAG), el modelo desconoce cualquier evento posterior a su fecha de corte de entrenamiento o perteneciente a repositorios privados de la organización.
+- **Conocimiento limitado:** Los pesos del modelo no se actualizan durante una conversación ordinaria. Puedes aportar información reciente o privada mediante contexto autorizado, búsqueda, APIs o recuperación aumentada por generación (*Retrieval-Augmented Generation* o RAG). Su disponibilidad y calidad deben verificarse; ninguna vía garantiza por sí sola una respuesta correcta.
+- **Sesgos:** Los datos de entrenamiento, las instrucciones y las fuentes aportadas pueden introducir tratamientos desiguales o perspectivas incompletas. Evalúa resultados en ejemplos representativos de las personas y situaciones afectadas.
 - **Sensibilidad a la formulación (*prompt brittleness*):** Variaciones sutiles en la redacción de la instrucción pueden ocasionar respuestas dispares o inconsistencias en tareas de razonamiento delicadas.
+
+📘 **Concepto — De la limitación al riesgo gestionable.** El perfil de IA generativa del NIST (NIST AI 600-1, 2024) convierte varias de estas limitaciones en categorías de riesgo que una organización puede identificar, medir y gestionar. Llama *confabulación* a lo que aquí denominamos alucinación: contenido erróneo o falso presentado con seguridad. Agrupa los sesgos bajo *sesgo dañino y homogeneización*, que incluye diferencias de rendimiento entre grupos o idiomas y salidas excesivamente uniformes. En total describe doce categorías, de la integridad de la información a la seguridad y la propiedad intelectual, y propone acciones organizadas en cuatro funciones: gobernar, mapear, medir y gestionar. Es una guía voluntaria, no una norma legal. El Capítulo 28 la sitúa junto a los demás marcos de cumplimiento.
 
 ⚠ **Error:** Asumir que una respuesta fluida y convincente equivale a una respuesta verdadera. En entornos profesionales, toda afirmación fáctica generada por un modelo debe respaldarse con citas a documentos fuente (*grounding*) o validarse mediante supervisión humana y pruebas automáticas.
 
@@ -123,7 +129,7 @@ Diseñar soluciones fiables exige conocer con igual precisión lo que la tecnolo
 
 - La IA ha transitado desde sistemas basados en reglas artesanales (IA simbólica) y aprendizaje estadístico hasta los modelos fundacionales masivos basados en Transformers.
 - La IA generativa transforma el paradigma computacional: pasa de la discriminación y clasificación de datos existentes a la síntesis y transformación probabilística de nuevos artefactos.
-- Los modelos fundacionales se construyen mediante un preentrenamiento masivo auto-supervisado seguido de una fase de alineamiento por preferencias (SFT/RLHF).
+- Los modelos fundacionales admiten distintos objetivos de entrenamiento; muchos LLM conversacionales combinan preentrenamiento autorregresivo y postentrenamiento.
 - Las aplicaciones de mayor impacto no sustituyen el juicio humano, sino que potencian la síntesis, el análisis técnico, la generación de código y la orquestación de tareas complejas.
 - Conocer las limitaciones estructurales (alucinaciones, límites de contexto y ausencia de cálculo determinista) es indispensable para diseñar arquitecturas seguras y verificables.
 
@@ -138,16 +144,19 @@ Diseñar soluciones fiables exige conocer con igual precisión lo que la tecnolo
 
 ### 💡 Buenas prácticas
 
-- Define siempre el rol, la tarea concreta y las restricciones de formato en tus instrucciones para reducir la variabilidad probabilística.
+- Define la tarea, los datos y el formato esperado; añade un rol cuando aporte contexto útil. Comprueba el efecto con ejemplos, porque una fórmula de prompt no garantiza calidad.
 - Implementa siempre un mecanismo de verificación (humano o automático) cuando la salida del modelo afecte a decisiones de negocio, código en producción o seguridad.
 - Consulta el archivo `P-01-001-evaluacion-caso-uso.md` en el repositorio companion antes de autorizar el desarrollo de cualquier solución basada en IA generativa.
 - Compara periódicamente el rendimiento de modelos comerciales de frontera con modelos abiertos ejecutables en entornos locales.
+- Al evaluar un caso de uso, repasa una lista explícita de principios de IA responsable. Microsoft, por ejemplo, utiliza seis: equidad, fiabilidad y seguridad, privacidad y protección, inclusión, transparencia y responsabilidad. Te ayudan a detectar riesgos que una prueba de exactitud no muestra.
 
 ### ✏ Ejercicios
 
-1. Selecciona tres tareas habituales de tu jornada laboral y clasifícalas según deban resolverse mediante programación clásica/determinista, mediante IA generativa o mediante un modelo híbrido. Justifica tu criterio apoyándote en la sección 01.4. *(Pauta de solución: revisa los criterios del prompt P-01-001 en el companion).*
-2. Ejecuta una consulta con tu asistente habitual solicitándole un cálculo numérico complejo de varios pasos y observa si comete fallos lógicos. A continuación, indícale que escriba y ejecute un script en Python para resolverlo y compara la fiabilidad de ambos resultados. *(Pauta de solución: observa cómo el uso de herramientas mitiga las limitaciones matemáticas del modelado autorregresivo).*
-3. Localiza el diagrama `diagrams/cap-01-fig-01-evolucion-ia.mmd` en el repositorio y visualízalo con un visor de Mermaid para identificar las cuatro etapas evolutivas. *(Pauta de solución: el archivo fuente se ubica en la carpeta de diagramas del repositorio companion).*
+1. Clasifica estas tareas: calcular el total de una factura con reglas fijas; preparar un borrador a partir de notas; responder sobre un catálogo actualizado citando registros. Propón automatización clásica, IA generativa o una combinación y justifica datos, tolerancia al error y verificación. Después aplica la rúbrica a tres tareas propias descritas sin información confidencial.
+2. Calcula una compra ficticia: 37 unidades a 19,95 €, descuento del 12 % sobre el subtotal e impuesto del 21 % sobre la base descontada. Redondea solo el total final a dos decimales, con criterio comercial. Compara una respuesta textual del asistente con una calculadora o con `exercises/cap-01/calculo_verificado.py`. Registra modelo, fecha y uso de herramientas; si ambos aciertan, explica qué evidencia aporta cada método. No necesitas contratar un intérprete integrado.
+3. Visualiza `diagrams/cap-01-fig-01-evolucion-ia.mmd` con Mermaid o lee sus etiquetas como texto. Explica los cuatro enfoques y por qué su secuencia no significa que los anteriores hayan desaparecido.
+
+Soluciones, resultado numérico y criterios de aceptación: [companion del Capítulo 1](../../exercises/cap-01/soluciones.md). El ejercicio 2 puede comprobarse localmente con `python exercises/cap-01/calculo_verificado.py`.
 
 ### 🧪 Laboratorio relacionado
 
@@ -156,6 +165,9 @@ Diseñar soluciones fiables exige conocer con igual precisión lo que la tecnolo
 ### 📚 Bibliografía
 
 - Bommasani, R., Hudson, D. A., Adeli, E., Altman, R., Arora, S., von Arx, S., ... & Liang, P. (2021). *On the Opportunities and Risks of Foundation Models*. Stanford Institute for Human-Centered Artificial Intelligence (HAI), arXiv:2108.07258.
+- Devlin, J., Chang, M.-W., Lee, K., & Toutanova, K. (2019). *BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding*. NAACL-HLT. <https://arxiv.org/abs/1810.04805>.
+- Liu, N. F., et al. (2024). *Lost in the Middle: How Language Models Use Long Contexts*. TACL, 12, 157–173. <https://arxiv.org/abs/2307.03172>.
+- National Institute of Standards and Technology. (2024). *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile* (NIST AI 600-1). <https://doi.org/10.6028/NIST.AI.600-1>.
 - Russell, S., & Norvig, P. (2020). *Artificial Intelligence: A Modern Approach* (4th ed.). Pearson.
 - Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., & Polosukhin, I. (2017). *Attention Is All You Need*. Advances in Neural Information Processing Systems (NeurIPS 2017), 30, 5998–6008.
 
@@ -164,5 +176,8 @@ Diseñar soluciones fiables exige conocer con igual precisión lo que la tecnolo
 - Anthropic — Core Views on AI Safety: <https://www.anthropic.com/news/core-views-on-ai-safety> — consultado 2026-07-30
 - Google DeepMind — Research: <https://deepmind.google/research/> — consultado 2026-07-30
 - OpenAI — Research: <https://openai.com/research/> — consultado 2026-07-30
+- Microsoft Learn — AI concepts for developers and technology professionals (IA generativa, agentes y RAG): <https://learn.microsoft.com/training/paths/ai-concepts/> — consultado 2026-12-08
+- Microsoft Learn — Guía de estudio del examen AI-901 (principios de IA responsable): <https://learn.microsoft.com/credentials/certifications/resources/study-guides/ai-901> — consultado 2026-12-08
+- Google for Developers — Machine Learning Crash Course, módulo *Large language models*: <https://developers.google.com/machine-learning/crash-course/llm> — consultado 2026-12-08
 
-<!-- Conexión narrativa: comprendida la perspectiva evolutiva y la naturaleza probabilística de los modelos fundacionales, el Capítulo 2 profundiza en la mecánica interna que hace posible su funcionamiento: qué son los tokens, cómo se construyen los embeddings, el funcionamiento de la ventana de contexto y la gestión de la memoria operativa. -->
+Ya dispones de criterios para distinguir una aplicación útil de una demostración convincente. El Capítulo 2 explica los mecanismos que condicionan esas decisiones: tokens, representaciones, contexto, memoria y herramientas.

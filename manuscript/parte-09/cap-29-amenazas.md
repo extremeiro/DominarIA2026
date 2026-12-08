@@ -9,7 +9,7 @@ acto: "Gobernar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 # Capítulo 29. Amenazas
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,25 @@ acto: "Gobernar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 ---
 
-## 29.1 Introducción
+## 29.1 OWASP Top 10 para LLM
 
-## 29.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 29.2 MITRE ATLAS
 
-## 29.3 Buenas prácticas
+…
 
-💡 …
+## 29.3 Prompt Injection
 
-## 29.4 Errores frecuentes
+…
 
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
+## 29.4 Data Poisoning
 
-## 29.5 Casos reales
+…
 
-🔍 …
+## 29.5 Shadow AI *(visión organizativa; el nivel personal se trata en el Capítulo 15)*
+
+…
 
 ---
 
@@ -70,4 +72,4 @@ acto: "Gobernar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

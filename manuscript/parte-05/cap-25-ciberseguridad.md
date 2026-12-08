@@ -9,7 +9,7 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 # Capítulo 25. Ciberseguridad
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,41 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 ---
 
-## 25.1 Introducción
+## 25.1 IA en el SOC
 
-## 25.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 25.2 Microsoft Sentinel
 
-## 25.3 Buenas prácticas
+…
 
-💡 …
+## 25.3 Defender XDR
 
-## 25.4 Errores frecuentes
+…
 
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
+## 25.4 Purview
 
-## 25.5 Casos reales
+…
 
-🔍 …
+## 25.5 Entra ID
+
+…
+
+## 25.6 KQL asistido por IA
+
+…
+
+## 25.7 Threat Hunting
+
+…
+
+## 25.8 Playbooks
+
+…
+
+## 25.9 Automatización
+
+…
 
 ---
 
@@ -70,4 +88,4 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

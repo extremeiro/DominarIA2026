@@ -9,7 +9,7 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 # Capítulo 07. Dominar una herramienta
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,21 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 ---
 
-## 07.1 Introducción
+## 07.1 Capacidades clave: razonamiento, contexto, multimodalidad, herramientas, agentes
 
-## 07.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 07.2 Criterios de selección según caso de uso
 
-## 07.3 Buenas prácticas
+…
 
-💡 …
+## 07.3 Panorama de productos 2026 *(sección actualizable)*
 
-## 07.4 Errores frecuentes
+…
 
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
+## 07.4 Comparativa por capacidades
 
-## 07.5 Casos reales
-
-🔍 …
+…
 
 ---
 
@@ -70,4 +68,4 @@ acto: "Trabajar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

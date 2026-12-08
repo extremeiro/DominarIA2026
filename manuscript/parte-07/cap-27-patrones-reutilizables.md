@@ -9,7 +9,7 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 # Capítulo 27. Patrones reutilizables
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,25 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 ---
 
-## 27.1 Introducción
+## 27.1 Analizar → Validar → Documentar
 
-## 27.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 27.2 Leer PDF → Resumir → Presentar
 
-## 27.3 Buenas prácticas
+…
 
-💡 …
+## 27.3 Diseñar proyectos
 
-## 27.4 Errores frecuentes
+…
 
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
+## 27.4 Preparar reuniones
 
-## 27.5 Casos reales
+…
 
-🔍 …
+## 27.5 Cómo crear tus propios patrones
+
+…
 
 ---
 
@@ -70,4 +72,4 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

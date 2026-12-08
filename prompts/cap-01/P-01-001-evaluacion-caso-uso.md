@@ -3,7 +3,7 @@ id: P-01-001
 capitulo: 01
 titulo: "Evaluación de idoneidad para casos de uso de IA Generativa"
 herramienta: "genérico"
-version: 1.0
+version: 1.1
 ---
 
 ## Contexto
@@ -19,7 +19,8 @@ Evaluar si un problema o proceso operativo empresarial es adecuado para abordars
 1. Necesidad de procesamiento cognitivo vs. determinista.
 2. Tolerancia al error y probabilidad de alucinación.
 3. Disponibilidad y privacidad de datos.
-4. Veredicto arquitectónico (Descartar / Automatización clásica / IA Generativa / Híbrido RAG + herramientas).
+4. Veredicto arquitectónico (Descartar / Automatización clásica / IA Generativa / Híbrido con fuentes y/o herramientas).
+Distingue hechos, supuestos y datos que faltan. No inventes tasas de error ni ahorros: propón cómo medirlos.
 
 Caso a evaluar:
 """
@@ -30,5 +31,4 @@ Caso a evaluar:
 ```
 
 ## Resultado comentado
-El prompt obliga al modelo a adoptar una postura analítica y no complaciente, categorizando objetivamente si la solución requiere IA generativa o si una simple consulta SQL o regla condicional es más eficiente, económica y segura.
-
+El prompt organiza una evaluación inicial; no garantiza objetividad ni permite estimar una probabilidad de alucinación sin mediciones. Aporta datos ficticios o autorizados, separa hechos de supuestos y contrasta la recomendación con requisitos y pruebas. Para el caso hipotético de soporte del capítulo, se espera revisión humana y medición de errores y tiempos antes de adoptar el flujo. Consulta la rúbrica en `exercises/cap-01/soluciones.md`.

@@ -9,7 +9,7 @@ acto: "Comprender"        # Comprender | Trabajar | Organizar | Aplicar | Gobern
 
 # Capítulo 05. Técnicas avanzadas
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,43 @@ acto: "Comprender"        # Comprender | Trabajar | Organizar | Aplicar | Gobern
 
 ---
 
-## 05.1 Introducción
+## 05.1 Técnicas de razonamiento
 
-## 05.2 Fundamentos
+…
 
-📘 **Concepto** — …
+- Zero-shot y Few-shot
 
-## 05.3 Buenas prácticas
+- Chain of Thought
 
-💡 …
+- Self-Consistency
 
-## 05.4 Errores frecuentes
+- Reflection
 
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
+- ReAct
 
-## 05.5 Casos reales
+- PAL
 
-🔍 …
+## 05.2 Técnicas de estructura y composición
+
+…
+
+- XML Prompting
+
+- JSON Prompting
+
+- Prompt Chaining
+
+- Prompt Compression y Expansion
+
+- Meta Prompting
+
+## 05.3 Integración con herramientas
+
+…
+
+- Tool Calling (Function Calling)
+
+- Salidas estructuradas (Structured Outputs)
 
 ---
 
@@ -70,4 +90,4 @@ acto: "Comprender"        # Comprender | Trabajar | Organizar | Aplicar | Gobern
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

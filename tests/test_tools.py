@@ -23,6 +23,18 @@ class CommonTests(unittest.TestCase):
 
 
 class ChapterGeneratorTests(unittest.TestCase):
+    def test_sections_follow_canonical_index_and_preserve_subtopics(self):
+        sections = create_chapter.chapter_sections(5)
+        self.assertIn("## 05.1 Técnicas de razonamiento", sections)
+        self.assertIn("- Chain of Thought", sections)
+        self.assertIn("## 05.3 Integración con herramientas", sections)
+        self.assertNotIn("## 06.", sections)
+
+    def test_all_chapters_have_canonical_sections(self):
+        for number in range(32):
+            with self.subTest(chapter=number):
+                self.assertIn(f"## {number:02d}.1 ", create_chapter.chapter_sections(number))
+
     def test_metadata_maps_chapter_to_canonical_part_and_act(self):
         self.assertEqual(
             create_chapter.chapter_metadata(20),

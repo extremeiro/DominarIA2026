@@ -9,7 +9,7 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 # Capítulo 24. Dirección y estrategia
 
-<!-- Conexión narrativa: 1–2 frases que enlazan con el capítulo anterior -->
+Conexión con el capítulo anterior: …
 
 ## Ficha del capítulo
 
@@ -25,23 +25,17 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 
 ---
 
-## 24.1 Introducción
+## 24.1 Análisis y toma de decisiones
 
-## 24.2 Fundamentos
+…
 
-📘 **Concepto** — …
+## 24.2 Comunicación ejecutiva
 
-## 24.3 Buenas prácticas
+…
 
-💡 …
+## 24.3 Talento y roles emergentes
 
-## 24.4 Errores frecuentes
-
-⚠ **Error:** … · **Causa:** … · **Corrección:** …
-
-## 24.5 Casos reales
-
-🔍 …
+…
 
 ---
 
@@ -70,4 +64,4 @@ acto: "Aplicar"        # Comprender | Trabajar | Organizar | Aplicar | Gobernar
 ### 📖 Documentación oficial
 - URL canónica — consultado AAAA-MM-DD
 
-<!-- Conexión narrativa: 1–2 frases que anticipan el capítulo siguiente -->
+Transición al capítulo siguiente: …

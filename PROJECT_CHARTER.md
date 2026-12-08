@@ -5,7 +5,7 @@
 | Campo | Valor |
 |---|---|
 | Estado | Arquitectura congelada (v1.0) — Fase 2 en curso |
-| Documentos normativos | `docs/indice/` (Índice v1.0) · `docs/style-guide/` (Guía Editorial v1.0) |
+| Documentos normativos | `docs/indice/` (Índice v1.0) · `docs/style-guide/` (Guía Editorial v1.1) |
 | Formato fuente | Markdown (fuente única) |
 | Repositorio | Este repositorio (`main` estable · `next` próxima edición) |
 
@@ -17,7 +17,7 @@ Desarrollar una obra técnica de referencia sobre Inteligencia Artificial aplica
 
 ## 2. Objetivos
 
-1. Publicar la edición 1.0 del libro (31 capítulos, 10 partes, 7 laboratorios, apéndices) conforme al Índice v1.0.
+1. Publicar la edición 1.0 del libro (32 capítulos numerados del 0 al 31, Parte 0 y Partes I–X, 7 laboratorios y apéndices) conforme al Índice v1.0.
 2. Mantener el 100 % del contenido bajo la Guía Editorial (ficha de capítulo, iconografía, diagramas como código, plantilla de laboratorio).
 3. Publicar el repositorio companion (prompts, plantillas, código de laboratorios, diagramas fuente) sincronizado con el libro.
 4. Generar automáticamente HTML, PDF, DOCX y EPUB desde la fuente Markdown.

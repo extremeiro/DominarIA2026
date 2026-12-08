@@ -5,4 +5,5 @@ __pycache__/
 website/site/
 site/
 *.pyc
+.venv-ejercicios/
 .DS_Store

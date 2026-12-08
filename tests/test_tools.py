@@ -73,6 +73,22 @@ class DiagramTests(unittest.TestCase):
         self.assertIn("*Figura 2.1 — ", out)
         self.assertNotIn("%%", out)
 
+    def test_portal_links_outside_manuscript_point_to_repo(self):
+        import mkdocs_hooks
+        md = ("[Soluciones](../../exercises/cap-05/soluciones.md) · "
+              "[Cap. 4](../parte-02/cap-04-anatoma-del-prompt.md) · "
+              "[Plantilla](../../templates/prompt.md#prompt) · "
+              "[Web](https://example.org) · [Ancla](#seccion)")
+        out = mkdocs_hooks.companion_links(
+            md, "parte-02/cap-05-tcnicas-avanzadas.md",
+            "https://github.com/extremeiro/DominarIA2026")
+        base = "https://github.com/extremeiro/DominarIA2026/blob/next/"
+        self.assertIn(f"]({base}exercises/cap-05/soluciones.md)", out)
+        self.assertIn(f"]({base}templates/prompt.md#prompt)", out)
+        self.assertIn("](../parte-02/cap-04-anatoma-del-prompt.md)", out)
+        self.assertIn("](https://example.org)", out)
+        self.assertIn("](#seccion)", out)
+
     @patch("diagrams.shutil.which", return_value=None)
     def test_mmdc_is_required_without_override(self, _which):
         with patch.dict("os.environ", {}, clear=False) as env:

@@ -39,6 +39,7 @@ validación `--strict` convierte esos avisos en error y se utiliza para publicar
 - `validate.yml` — en cada PR y push: validación editorial.
 - `build.yml` — en push a `main`/`next`: validación + 4 salidas como artefactos.
 - `publish.yml` — en tag `edicion-X.Y`: validación estricta, GitHub Release con las salidas y despliegue del portal (Pages).
+- `portal.yml` — en push a `next` que cambie el manuscrito, los diagramas o la configuración del portal: despliega en Pages el portal de trabajo con los capítulos en desarrollo.
 
 ## Estructura
 ```
@@ -47,25 +48,20 @@ manuscript/  prólogo, parte-00…parte-10, apéndices (fuente única Markdown)
 prompts/     biblioteca P-XX-NNN por capítulo        diagrams/  diagramas como código + 6 plantillas
 labs/        recursos de los 7 laboratorios          templates/ capítulo, laboratorio, prompt
 exercises/   ejercicios reproducibles y soluciones de los capítulos redactados
-exercises/   ejercicios reproducibles y soluciones de los capítulos redactados
 tools/       herramientas del proyecto (Python)      scripts/   wrappers
 exports/     salidas generadas                       website/   portal MkDocs (generado)
 ```
 
-## Antes de publicar en GitHub
-1. Resolver `LICENSE` (propuesta dual dentro del fichero).
-2. `git config user.email` con tu correo real.
-3. Activar GitHub Pages con origen "GitHub Actions".
+## Licencia
+
+Licencia dual (ver [`LICENSE`](LICENSE)):
+
+- **Contenido editorial** (manuscrito, documentación, prompts, diagramas, ejercicios y plantillas): [CC BY-NC-ND 4.0](LICENSE-CONTENIDO-CC-BY-NC-ND-4.0.txt).
+- **Código** (`tools/`, `scripts/`, `tests/`, código de `labs/` y de `exercises/`, `.github/`): MIT.
 
 ## Práctica y rutas
 
-Las soluciones de los capítulos 0–2 están en `exercises/cap-00/`, `exercises/cap-01/` y `exercises/cap-02/`. El ejercicio numérico se ejecuta con `python exercises/cap-01/calculo_verificado.py`; la guía del Capítulo 2 incluye instalación aislada y una medición de tokens de referencia para trabajar sin Python.
-
-La matriz `docs/rutas/matriz-rutas.md` registra las duraciones disponibles. Los objetivos de 20, 60 y 120 horas siguen pendientes de auditoría completa.
-
-## Práctica y rutas
-
-Las soluciones de los capítulos 0–2 están en `exercises/cap-00/`, `exercises/cap-01/` y `exercises/cap-02/`. El ejercicio numérico se ejecuta con `python exercises/cap-01/calculo_verificado.py`; la guía del Capítulo 2 incluye instalación aislada y una medición de tokens de referencia para trabajar sin Python.
+Las soluciones de los capítulos redactados (0–9) están en `exercises/cap-NN/`. El ejercicio numérico se ejecuta con `python exercises/cap-01/calculo_verificado.py`; la guía del Capítulo 2 incluye instalación aislada y una medición de tokens de referencia para trabajar sin Python.
 
 La matriz `docs/rutas/matriz-rutas.md` registra las duraciones disponibles. Los objetivos de 20, 60 y 120 horas siguen pendientes de auditoría completa.
 

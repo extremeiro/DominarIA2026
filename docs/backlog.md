@@ -20,7 +20,8 @@ Estados: `Backlog · Borrador · Revisión técnica · Revisión editorial · Pu
 | B012 | Capítulo 7 | 3 | Alta | Borrador |
 | B013 | Capítulo 8 | 3 | Alta | Borrador |
 | B014 | Capítulo 9 | 3 | Alta | Borrador |
-| B015–B020 | Capítulos 10–15 | 3 | Alta | Backlog |
+| B015 | Capítulo 10 | 3 | Alta | Borrador |
+| B016–B020 | Capítulos 11–15 | 3 | Alta | Backlog |
 | B021–B023 | Capítulos 16–18 | 4 | Media | Backlog |
 | B024–B032 | Capítulos 19–27 | 5 | Media | Backlog |
 | B033–B036 | Capítulos 28–31 | 6 | Media | Backlog |

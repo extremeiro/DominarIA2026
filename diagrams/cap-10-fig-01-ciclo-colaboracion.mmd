@@ -1,0 +1,15 @@
+%% Figura 10.1 — Ciclo de colaboración con la IA en una tarea
+%% Tipo: Proceso — actividades y decisiones
+flowchart LR
+    A["<b>Preguntas previas</b><br/>El modelo pregunta<br/>lo que falta"]
+    B["<b>Borrador</b><br/>Primera respuesta"]
+    C["<b>Revisión crítica<br/>o debate</b><br/>Objeciones, premortem,<br/>posiciones separadas"]
+    D{"¿Cumple el<br/>criterio?"}
+    E["<b>Iteración dirigida</b><br/>Diagnóstico y<br/>cambio concreto"]
+    F["<b>Autoevaluación</b><br/>Dónde revisar primero"]
+    G["<b>Verificación externa</b><br/>y entrega"]
+    A --> B --> C --> D
+    D -->|"no"| E --> B
+    D -->|"sí"| F --> G
+    class C acento
+    class G salida

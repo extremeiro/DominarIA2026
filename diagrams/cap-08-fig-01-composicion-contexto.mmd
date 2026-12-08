@@ -1,0 +1,22 @@
+%% Figura 8.1 — Composición del contexto: componentes persistentes y dinámicos
+%% Tipo: Arquitectura — componentes y relaciones
+flowchart LR
+    subgraph P ["Persistente · lo diseñas una vez"]
+        direction TB
+        P1["<b>Instrucciones</b><br/>brief, audiencia,<br/>restricciones"]
+        P2["<b>Archivos de referencia</b><br/>fuentes filtradas<br/>y vigentes"]
+        P3["<b>Memoria</b><br/>preferencias y hechos<br/>guardados por la aplicación"]
+    end
+    subgraph D ["Dinámico · cambia en cada turno"]
+        direction TB
+        D1["<b>Historial</b><br/>turnos anteriores<br/>o su resumen"]
+        D2["<b>Recuperado y herramientas</b><br/>fragmentos, búsquedas,<br/>resultados"]
+        D3["<b>Petición actual</b><br/>prompt de la tarea"]
+    end
+    V["<b>Ventana de contexto</b><br/>finita · todo compite<br/>por el mismo espacio"]
+    M["<b>Modelo</b><br/>respuesta"]
+    P --> V
+    D --> V
+    V --> M
+    class V acento
+    class M salida

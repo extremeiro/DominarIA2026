@@ -13,7 +13,7 @@ Claves: R = Rápida; P = Profesional; E = Experto; Em = Empresa; C = Ciberseguri
 | 04 | 1,0 | 1,0 | R, P, E, Em, C, D | Registrado en ficha |
 | 05 | 1,5 | 1,5 | R, P, E, Em, C, D | Registrado en ficha |
 | 06 | 1,0 | 1,0 | P, E, C, D | Registrado en ficha |
-| 07 | — | — | P, E, C, D | Pendiente |
+| 07 | 1,0 | 1,5 | P, E, C, D | Registrado en ficha |
 | 08 | — | — | R, P, E, Em, C, D | Pendiente |
 | 09 | — | — | P, E, C, D | Pendiente |
 | 10 | — | — | R, P, E, C, D | Pendiente |

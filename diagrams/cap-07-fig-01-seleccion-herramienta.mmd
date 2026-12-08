@@ -1,0 +1,15 @@
+%% Figura 7.1 — De un caso de uso a una herramienta principal
+%% Tipo: Proceso — actividades y decisiones
+flowchart TB
+    A["<b>1 · Caso de uso</b><br/>Tareas, datos,<br/>usuarios y frecuencia"]
+    B["<b>2 · Capacidades críticas</b><br/>Razonamiento · contexto ·<br/>multimodalidad · herramientas · agentes"]
+    C{"<b>3 · Requisitos eliminatorios</b><br/>Datos · coste · disponibilidad ·<br/>integración · cumplimiento"}
+    D["<b>4 · Lista corta</b><br/>2–3 candidatas según<br/>documentación oficial"]
+    E["<b>5 · Evaluación</b><br/>Mismas tareas propias<br/>y criterios previos"]
+    F["<b>6 · Herramienta principal</b><br/>Plan de dominio y<br/>reevaluación por calendario"]
+    X["Descartada"]
+    A --> B --> C
+    C -->|"cumple"| D --> E --> F
+    C -.->|"no cumple"| X
+    class C acento
+    class F salida

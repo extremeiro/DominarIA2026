@@ -140,6 +140,7 @@ Cubre tanto la seguridad de los sistemas de IA (*Security for AI*) como el uso d
 |---|---|
 | 0 | F01 (AI concepts), F03 (ML Crash Course), F05 (NetAcad); convención de fuentes basada en §1 |
 | 1 | F01 (AI concepts, AI-901: principios de IA responsable), F03 (módulo LLM), F31 (NIST AI 600-1) |
+| 7 | F01 (Introduction to building AI agents), F02 (Bedrock AgentCore), F03 (Gemini models, Gemini Enterprise Agent Platform), F07 (models), F08 (models overview); HELM (Liang et al. 2023) y Chatbot Arena (Chiang et al. 2024). Sección 07.3 actualizable: revisar cada semestre |
 | 6 | §1 (niveles A1–C, adaptados para el lector), F01 (AI-901, Azure AI Fundamentals), F49 (Stanford AI Index 2026); bibliografía: Wineburg y McGrew 2019, Caulfield y Wineburg 2023, Mitchell et al. 2019, Knowles 1984 |
 | 5 | F01 (Prompt engineering techniques), F03 (Gemini prompt design strategies), F07 (prompt engineering, reasoning best practices, function calling), F08 (prompt engineering, structured outputs, define tools, writing tools for agents); bibliografía A3 del capítulo (13 artículos, de Brown 2020 a Huang 2024) |
 | 4 | F01 (System message design, Prompt engineering techniques, .NET), F03 (Gemini prompt design strategies), F07 (OpenAI prompt engineering), F08 (Anthropic prompt engineering); Zheng et al. 2024 (A3) |

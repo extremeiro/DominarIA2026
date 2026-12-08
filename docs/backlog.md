@@ -10,7 +10,7 @@ Estados: `Backlog · Borrador · Revisión técnica · Revisión editorial · Pu
 | B002 | Capítulo 0 | 2 | Alta | Revisión técnica |
 | B003 | Capítulo 1 | 2 | Alta | Revisión técnica |
 | B004 | Capítulo 2 | 2 | Alta | Revisión técnica |
-| B005 | Capítulo 3 | 2 | Alta | Backlog |
+| B005 | Capítulo 3 | 2 | Alta | Borrador |
 | B006 | Capítulo 4 | 2 | Alta | Backlog |
 | B007 | Capítulo 5 | 2 | Alta | Backlog |
 | B008 | Diagramas Parte I | 2 | Media | Backlog |

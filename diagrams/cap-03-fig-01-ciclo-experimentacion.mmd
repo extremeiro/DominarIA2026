@@ -1,0 +1,12 @@
+%% Figura 3.1 — Ciclo de experimentación deliberada con IA
+%% Tipo: Proceso — ciclo iterativo
+flowchart LR
+    A["<b>1 · Objetivo</b><br/>Qué necesito<br/>y qué hipótesis pruebo"]
+    B["<b>2 · Criterio</b><br/>Cómo sabré si funciona<br/><i>antes de preguntar</i>"]
+    C["<b>3 · Experimento</b><br/>Prompt, modelo,<br/>fecha y datos"]
+    D["<b>4 · Evaluación</b><br/>Resultado frente<br/>al criterio"]
+    E["<b>5 · Registro y ajuste</b><br/>Qué conservo,<br/>qué descarto"]
+    A --> B --> C --> D --> E
+    E -.->|"siguiente hipótesis"| A
+    class B acento
+    class E salida

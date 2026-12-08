@@ -140,6 +140,7 @@ Cubre tanto la seguridad de los sistemas de IA (*Security for AI*) como el uso d
 |---|---|
 | 0 | F01 (AI concepts), F03 (ML Crash Course), F05 (NetAcad); convención de fuentes basada en §1 |
 | 1 | F01 (AI concepts, AI-901: principios de IA responsable), F03 (módulo LLM), F31 (NIST AI 600-1) |
+| 3 | F08 (AI Fluency, marco de Dakan y Feller); bibliografía A3 propia del capítulo (Ericsson 1993, Parasuraman y Manzey 2010, Dell'Acqua 2023, Brynjolfsson 2025, Bastani 2025, Lee 2025, Becker 2025) |
 | 2 | F01 (Security Adoption Framework), F03 (módulo LLM), F08 (context engineering, building effective agents), F34 (LLM01:2026), F35 (ASI01), F41 (MCP Security Cheat Sheet) |
 
 Las citas de los capítulos 0–2 marcadas «consultado 2026-12-08» se basan en la documentación de Microsoft Learn (consultada directamente) y en extractos de búsqueda para el resto. Antes de pasar los capítulos a revisión editorial hay que abrir cada URL y confirmar la redacción literal de F08, F31, F34, F35 y F41.

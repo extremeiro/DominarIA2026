@@ -140,6 +140,7 @@ Cubre tanto la seguridad de los sistemas de IA (*Security for AI*) como el uso d
 |---|---|
 | 0 | F01 (AI concepts), F03 (ML Crash Course), F05 (NetAcad); convención de fuentes basada en §1 |
 | 1 | F01 (AI concepts, AI-901: principios de IA responsable), F03 (módulo LLM), F31 (NIST AI 600-1) |
+| 11 | F08 (AI Fluency), F40 (Reglamento (UE) 2024/1689, EUR-Lex), RGPD (EUR-Lex); Parasuraman, Sheridan y Wickens 2000, Bainbridge 1983, Parasuraman y Manzey 2010, Bastani 2025, Becker 2025 |
 | 10 | F01 (customizing LLMs: experimentar e iterar), F03 (Google Prompting Essentials); Sharma et al. 2024, Du et al. 2024, Klein 2007, Xiong et al. 2024, Huang et al. 2024 |
 | 9 | F01 (Copilot privacy, data protection and auditing, controls security and governance), F08 (Agent Skills), Linux Foundation (AAIF), agentskills.io; Polanyi 1966, Nonaka y Takeuchi 1995 |
 | 8 | F08 (context engineering), F01 (prompt engineering, Microsoft 365 Copilot release notes, Copilot Notebooks); Liu et al. 2024 |

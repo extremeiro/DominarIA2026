@@ -1,0 +1,23 @@
+%% Figura 11.1 — Cómo elegir el nivel de delegación de una tarea
+%% Tipo: Decisión — árbol
+flowchart TB
+    Q1{"¿Decide algo importante<br/>sobre personas o tiene<br/>responsabilidad legal?"}
+    Q2{"¿Verificar cuesta<br/>menos que hacer?"}
+    Q3{"¿El error es reversible<br/>y de impacto bajo?"}
+    Q4{"¿Volumen alto y dentro<br/>de la frontera medida?"}
+    N1["<b>Nivel 1 · Sugerencia</b><br/>La IA propone; tú decides"]
+    NO["<b>No delegar todavía</b><br/>Aprende o busca revisor"]
+    N2["<b>Nivel 2 · Borrador</b><br/>Revisión completa"]
+    N3["<b>Nivel 3 · Muestreo</b><br/>Revisión de muestra<br/>y casos marcados"]
+    N4["<b>Nivel 4 · Excepciones</b><br/>Solo con controles automáticos<br/>y casos de prueba"]
+    Q1 -->|"sí"| N1
+    Q1 -->|"no"| Q2
+    Q2 -->|"no"| NO
+    Q2 -->|"sí"| Q3
+    Q3 -->|"no"| N2
+    Q3 -->|"sí"| Q4
+    Q4 -->|"no"| N2
+    Q4 -->|"sí"| N3
+    N3 -.->|"estable y medido<br/>durante meses"| N4
+    class Q1 acento
+    class N3 salida

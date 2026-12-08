@@ -4,6 +4,7 @@ Formato basado en Keep a Changelog. Versionado descrito en `PROJECT_CHARTER.md` 
 
 ## [No publicado]
 ### Añadido
+- Capítulo 11 v1.0 (borrador completo, 2026-12-08): cuatro niveles de delegación (Parasuraman, Sheridan y Wickens, 2000), criterios de delegabilidad, encargo con límites e informe, qué no delegar (incluidos RGPD art. 22 y Reglamento (UE) 2024/1689) y riesgos: complacencia, ironías de la automatización (Bainbridge, 1983), errores a escala, deriva y vacío de responsabilidad. Companion: `P-11-001`, `P-11-002`, Figura 11.1, `templates/ficha-delegacion.md` y soluciones.
 - Capítulo 10 v1.0 (borrador completo, 2026-12-08): iteración con diagnóstico, debate estructurado frente a la complacencia (Sharma et al., 2024; Du et al., 2024), revisión crítica y premortem (Klein, 2007), preguntas previas y autoevaluación como guía de revisión (Xiong et al., 2024). Companion: `P-10-001` a `P-10-004`, Figura 10.1 y soluciones. Portada del portal actualizada.
 - Licencia dual resuelta (2026-12-08): contenido editorial bajo CC BY-NC-ND 4.0 (`LICENSE-CONTENIDO-CC-BY-NC-ND-4.0.txt`) y código bajo MIT (`LICENSE`).
 - Portal de trabajo: `.github/workflows/portal.yml` despliega en GitHub Pages el manuscrito de `next` con `mkdocs build --strict`. El hook del portal reescribe los enlaces a recursos del companion (fuera de `manuscript/`) como URL del repositorio, y `mkdocs.yml` declara `repo_url` y el aviso de licencia.

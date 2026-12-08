@@ -8,7 +8,7 @@ estado: borrador          # página del portal web; no forma parte del libro exp
 **Guía práctica para trabajar con IA de forma profesional — de usuario a arquitecto de soluciones basadas en IA.**
 
 !!! warning "Obra en desarrollo"
-    Este portal muestra el manuscrito de trabajo (rama `next`). Los capítulos 0–10 están redactados; del 11 al 31, los laboratorios y los apéndices son esqueletos pendientes. Los capítulos en borrador no han pasado revisión técnica.
+    Este portal muestra el manuscrito de trabajo (rama `next`). Los capítulos 0–11 están redactados; del 12 al 31, los laboratorios y los apéndices son esqueletos pendientes. Los capítulos en borrador no han pasado revisión técnica.
 
 ## Capítulos redactados
 
@@ -25,6 +25,7 @@ estado: borrador          # página del portal web; no forma parte del libro exp
 | [8. Diseñar el contexto (Context Engineering)](parte-03/cap-08-disear-el-contexto-context-engineering.md) | Borrador |
 | [9. Transferir conocimiento](parte-03/cap-09-transferir-conocimiento.md) | Borrador |
 | [10. Colaborar con la IA](parte-03/cap-10-colaborar-con-la-ia.md) | Borrador |
+| [11. Delegar trabajo](parte-03/cap-11-delegar-trabajo.md) | Borrador |
 
 ## Descargas y recursos
 

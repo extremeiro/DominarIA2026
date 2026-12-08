@@ -1,0 +1,13 @@
+%% Figura 6.1 — Del descubrimiento a la aplicación: cómo filtrar una afirmación sobre IA
+%% Tipo: Proceso — filtro secuencial
+flowchart LR
+    A["<b>1 · Descubrir</b><br/>Fuente divulgativa<br/>o comunidad<br/><i>niveles B–C</i>"]
+    B["<b>2 · Contrastar</b><br/>Lectura lateral<br/>¿quién lo publica?<br/>¿quién más lo dice?"]
+    C["<b>3 · Confirmar</b><br/>Fuente primaria<br/>versión, fecha y condiciones<br/><i>niveles A1–A4</i>"]
+    D["<b>4 · Aplicar</b><br/>Prueba en el<br/>proyecto ancla"]
+    X["Descartar o<br/>marcar como no verificado"]
+    A --> B --> C --> D
+    B -.->|"sin fuente fiable"| X
+    C -.->|"no se confirma"| X
+    class C acento
+    class D salida

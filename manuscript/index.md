@@ -29,7 +29,7 @@ estado: borrador          # página del portal web; no forma parte del libro exp
 
 ## Descargas y recursos
 
-- **Versión preliminar en PDF, DOCX, EPUB y HTML:** [vista previa de los capítulos 0–9](https://github.com/extremeiro/DominarIA2026/releases/tag/vista-previa-2026-12-08).
+- **Versión preliminar en PDF, DOCX, EPUB y HTML:** [vista previa de los capítulos 0–11](https://github.com/extremeiro/DominarIA2026/releases/tag/vista-previa-caps-00-11).
 - **Repositorio companion** con prompts, plantillas, diagramas y soluciones: [github.com/extremeiro/DominarIA2026](https://github.com/extremeiro/DominarIA2026).
 - Empieza por el [Prólogo](prologo.md) y el [Capítulo 0](parte-00/cap-00-cmo-sacar-el-mximo-partido-a-esta-gua.md), que explica las rutas de lectura.
 
